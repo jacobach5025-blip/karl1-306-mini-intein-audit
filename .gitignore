@@ -1,0 +1,29 @@
+# --- Large raw inputs (not redistributed; AlphaFold Server Output Terms of Use)
+*.cif
+*.mmcif
+*.a3m
+*.pdb
+*.zip
+full_data_*.json
+# Raw AF3 output folders are never redistributed (only local research/intein-306/af3_*)
+af3_Cintein_N12/
+af3_Cintein_scramble12/
+af3_fused_142aa/
+af3_vidal_poscontrol/
+research/
+
+# --- API caches / data not redistributed
+data/cache/
+data/phage_survey/
+
+# --- Python / OS / caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# --- temporary
+*.tmp
+~$*
+*.log
