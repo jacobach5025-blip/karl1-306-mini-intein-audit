@@ -2,13 +2,14 @@
 
 **Author:** Gilboda (@gilboda1), Ph.D. · **ORCID:** 0009-0007-7658-6561
 **Version:** 1.0.0 · **Resource type:** Preprint (computational; not peer reviewed; no wet-lab data)
-**Status:** local preprint package (not deposited; no DOI assigned) · **Data date:** 2026-12-27 (KST)
-**업데이트: 2026-12-27 13:20 KST**
+**DOI:** [10.5281/zenodo.25675977](https://doi.org/10.5281/zenodo.25675977) (v1.0.0 Version DOI; Concept DOI [10.5281/zenodo.25675976](https://doi.org/10.5281/zenodo.25675976); Zenodo record <https://zenodo.org/records/25675977>)
+**Status:** public preprint — GitHub [jacobach5025-blip/karl1-306-mini-intein-audit](https://github.com/jacobach5025-blip/karl1-306-mini-intein-audit), Release `v1.0.0`; archived on Zenodo · **Data date:** 2026-12-27 (KST)
+**업데이트: 2026-12-27 13:32 KST**
 **Licence:** code MIT (`LICENSE`); manuscript, tables, figures CC BY 4.0 (`LICENSE-DATA`); AF3-derived data under the AlphaFold Server Output Terms of Use (`terms_of_use.md`)
 
 > **AlphaFold Server Output Terms of Use.** Confidence metrics, PAE-derived statistics, pLDDT values, distances, contacts and RMSDs reported here are derived from AlphaFold Server outputs and remain subject to the AlphaFold Server Output Terms of Use at <https://alphafoldserver.com/output-terms>. No AF3 output coordinates (mmCIF), full-data JSON, PAE matrices or MSAs are redistributed in this package.
 
-> **Honest-scope notice (업데이트: 2026-12-27 13:20 KST).** In the public indexes searched on 2026-12-27 (Zenodo, GitHub, Europe PMC, PostPrint and cached general web) **no prior independent audit of Conjecture #306 was found (0 teams)**; this is a statement about those indexes only (X was not searched) and is **not a priority claim**. One Zenodo record mentions #306 — Sohail's "Agentic Multimodal Triage" (`10.5281/zenodo.25577643`) — but its author states it is *"not evidence for or against any conjecture"*. The conjecture's population-genetic evidence (195 groups, 188/195 Cys1, Cys1 codon substitutions, dN/dS, 8 raw reads) is **not reproducible from the public data held here** and is marked **[미확인]** throughout. No wet-lab experiment was performed: **in vitro splicing activity is untested**. AF3 output is a structural-compatibility prediction, not proof of catalysis or binding. The five models of a job share one seed and are **not independent biological replicates**.
+> **Honest-scope notice (업데이트: 2026-12-27 13:32 KST).** In the public indexes searched on 2026-12-27 (Zenodo, GitHub, Europe PMC, PostPrint and cached general web) **no prior independent audit of Conjecture #306 was found (0 teams)**; this is a statement about those indexes only (X was not searched) and is **not a priority claim**. One Zenodo record mentions #306 — Sohail's "Agentic Multimodal Triage" (`10.5281/zenodo.25577643`) — but its author states it is *"not evidence for or against any conjecture"*. The conjecture's population-genetic evidence (195 groups, 188/195 Cys1, Cys1 codon substitutions, dN/dS, 8 raw reads) is **not reproducible from the public data held here** and is marked **[미확인]** throughout. No wet-lab experiment was performed: **in vitro splicing activity is untested**. AF3 output is a structural-compatibility prediction, not proof of catalysis or binding. The five models of a job share one seed and are **not independent biological replicates**.
 
 ---
 
@@ -33,8 +34,9 @@
 | Title | An independent computational audit of Claude Conjecture #306 (KARL-1): a four-run, 20-model AlphaFold Server benchmark of a 12-residue N-intein docked to the 130-residue C-intein, an Acinetobacter phage RNR insertion-site survey, and a scoped prior-audit ledger |
 | Author | Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561 |
 | Version · resource type | v1.0.0 · **Preprint** (computational; not peer reviewed; no wet-lab data) |
-| Status | local preprint package (not deposited; no DOI assigned) |
-| **업데이트** | **업데이트: 2026-12-27 13:20 KST** |
+| DOI | [10.5281/zenodo.25675977](https://doi.org/10.5281/zenodo.25675977) (v1.0.0 Version DOI) · [10.5281/zenodo.25675976](https://doi.org/10.5281/zenodo.25675976) (Concept DOI) |
+| Status | public preprint — GitHub Release `v1.0.0` · Zenodo record 25675977 |
+| **업데이트** | **업데이트: 2026-12-27 13:32 KST** |
 | Data date | 2026-12-27 (KST): AF3 outputs of 4 jobs (20 models), NCBI RefSeq/GenBank, InterPro precomputed records, RCSB PDB, UniProt/UniParc |
 | AF3 inputs | 4 submitted jobs (`inputs/`, 4 JSON files): C-intein(130) + N12 (seed 30601); C-intein(130) + scramble12 (30602); fused N12+C130 142 aa (30603); VidaL C123 + N16 (30604) |
 | Licence | code MIT; text, tables, figures CC BY 4.0; AF3-derived data under AlphaFold Server Output Terms of Use |
@@ -44,7 +46,7 @@
 
 | Version | Date · update | Changes |
 | --- | --- | --- |
-| **v1.0.0** | 2026-12-27 · **업데이트: 2026-12-27 13:20 KST** | First local build of the #306 package: Phase 1 locus/survey re-verification (1,308 nt, 73-genome survey, +1 Cys 60/60); four-run, 20-model AF3 benchmark recomputed from raw output (`scripts/01_analyze_af3_20models.py` → `results/af3_20model_table.csv/.json`, `af3_summary.json`, `verified_numbers.json`); Figures 1–3 (300 dpi PNG + PDF); `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `README.md`, `CITATION.cff`, `NOTICE.md`, `LICENSE`, `LICENSE-DATA`, `terms_of_use.md`; local git single commit. |
+| **v1.0.0** | 2026-12-27 · **업데이트: 2026-12-27 13:32 KST** | First build of the #306 package (public GitHub repository + Release `v1.0.0`; Zenodo v1.0.0 Version DOI 10.5281/zenodo.25675977, Concept DOI 10.5281/zenodo.25675976): Phase 1 locus/survey re-verification (1,308 nt, 73-genome survey, +1 Cys 60/60); four-run, 20-model AF3 benchmark recomputed from raw output (`scripts/01_analyze_af3_20models.py` → `results/af3_20model_table.csv/.json`, `af3_summary.json`, `verified_numbers.json`); Figures 1–3 (300 dpi PNG + PDF); `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `README.md`, `CITATION.cff`, `NOTICE.md`, `LICENSE`, `LICENSE-DATA`, `terms_of_use.md`; local git single commit; DOI metadata recorded in `README.md`, `CITATION.cff`, `NOTICE.md`, `MANUSCRIPT.md`, `LICENSE-DATA`. |
 
 ---
 
@@ -273,7 +275,7 @@ The docked split complex and the covalently fused 142-aa reference are structura
 
 ## 6. Data and code availability
 
-- This package (`publish/karl1-306-mini-intein-audit/`): `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `README.md`, `CITATION.cff`, `NOTICE.md`, `LICENSE` (MIT), `LICENSE-DATA` (CC BY 4.0), `terms_of_use.md`, `inputs/`, `scripts/`, `results/`, `figures/`.
+- This package — GitHub [jacobach5025-blip/karl1-306-mini-intein-audit](https://github.com/jacobach5025-blip/karl1-306-mini-intein-audit) (Release `v1.0.0`) · Zenodo record [25675977](https://zenodo.org/records/25675977) (v1.0.0 Version DOI [10.5281/zenodo.25675977](https://doi.org/10.5281/zenodo.25675977); Concept DOI [10.5281/zenodo.25675976](https://doi.org/10.5281/zenodo.25675976)) · local copy `publish/karl1-306-mini-intein-audit/` — contains: `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `README.md`, `CITATION.cff`, `NOTICE.md`, `LICENSE` (MIT), `LICENSE-DATA` (CC BY 4.0), `terms_of_use.md`, `inputs/`, `scripts/`, `results/`, `figures/`.
 - **Inputs** (`inputs/`): 4 AF3 job-request JSONs (seeds 30601–30604), `KARL1_intein306_sequences_verified.fasta` (11 sequences), `KARL1_intein306_sequence_metadata.json` (lengths, SHA-256, checks), `README_inputs.md`.
 - **Results** (`results/`): `af3_20model_table.csv` and `.json` (20 rows + 5×5 Kabsch matrices + per-residue deviation), `af3_summary.json` (per-run ranges, paired deltas, catalytic collapse), `verified_numbers.json` (SHA-256 of the two tables + job checks), `phase1_survey_summary.json`, `phase1_locus_verification.json`.
 - **Raw AF3 outputs are not redistributed** (AlphaFold Server Output Terms of Use); the analysis script points to `../../../research/intein-306` by default (`--af3-root` to override).
@@ -352,4 +354,4 @@ The docked split complex and the covalently fused 142-aa reference are structura
 
 ---
 
-*All statements above refer to the local package `publish/karl1-306-mini-intein-audit/` (v1.0.0; 업데이트: 2026-12-27 13:20 KST).*
+*All statements above refer to the public package `jacobach5025-blip/karl1-306-mini-intein-audit` (v1.0.0; Zenodo v1.0.0 Version DOI 10.5281/zenodo.25675977; Concept DOI 10.5281/zenodo.25675976; 업데이트: 2026-12-27 13:32 KST).*

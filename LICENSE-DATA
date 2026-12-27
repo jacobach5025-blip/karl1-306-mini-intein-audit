@@ -5,7 +5,7 @@ derived results (results/), the figures (figures/) and the AF3 input JSON files
 (inputs/) to the extent they are authored works of the author.
 
 Copyright (c) 2026 Gilboda (@gilboda1). Version 1.0.0, 2026-12-27.
-업데이트: 2026-12-27 13:20 KST
+업데이트: 2026-12-27 13:32 KST
 
 You are free to:
   • Share — copy and redistribute the material in any medium or format
@@ -39,5 +39,6 @@ Suggested attribution:
   Conjecture #306 (KARL-1): a four-run, 20-model AlphaFold Server benchmark of
   a 12-residue N-intein docked to the 130-residue C-intein, an Acinetobacter
   phage RNR insertion-site survey, and a scoped prior-audit ledger." Version
-  1.0.0, 2026-12-27 (업데이트: 2026-12-27 13:20 KST). Local preprint package;
-  ORCID 0009-0007-7658-6561; no DOI assigned (not deposited).
+  1.0.0, 2026-12-27 (업데이트: 2026-12-27 13:32 KST). Public preprint — GitHub
+  Release v1.0.0; Zenodo v1.0.0 Version DOI 10.5281/zenodo.25675977
+  (Concept DOI 10.5281/zenodo.25675976); ORCID 0009-0007-7658-6561.

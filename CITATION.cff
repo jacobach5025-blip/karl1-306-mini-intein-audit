@@ -1,6 +1,6 @@
-# 업데이트: 2026-12-27 13:20 KST
+# 업데이트: 2026-12-27 13:32 KST
 cff-version: 1.2.0
-message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0, local preprint package, 2026-12-27; no DOI assigned yet) and the prior work it builds on (Claude Conjecture #306, Version 1, 2026-12-17; Sohail Zenodo triage 10.5281/zenodo.25577643; Burton et al. 2020 PNAS doi:10.1073/pnas.2003613117)."
+message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0; Version DOI 10.5281/zenodo.25675977; Concept DOI 10.5281/zenodo.25675976 — resolves to the latest version; Zenodo record https://zenodo.org/records/25675977; GitHub Release v1.0.0) and the prior work it builds on (Claude Conjecture #306, Version 1, 2026-12-17; Sohail Zenodo triage 10.5281/zenodo.25577643; Burton et al. 2020 PNAS doi:10.1073/pnas.2003613117)."
 type: software
 title: "An independent computational audit of Claude Conjecture #306 (KARL-1): a four-run, 20-model AlphaFold Server benchmark of a 12-residue N-intein docked to the 130-residue C-intein, an Acinetobacter phage RNR insertion-site survey, and a scoped prior-audit ledger"
 abstract: >-
@@ -55,7 +55,25 @@ keywords:
   - composition-matched scramble
   - Kabsch RMSD
   - catalytic triad
-# v1.0.0 — local preprint package (publish/karl1-306-mini-intein-audit/), 2026-12-27 — no DOI assigned (not deposited)
+# v1.0.0 (this version) — Version DOI: 10.5281/zenodo.25675977 — Concept DOI (all versions): 10.5281/zenodo.25675976 — Zenodo record (v1.0.0): https://zenodo.org/records/25675977 — GitHub: https://github.com/jacobach5025-blip/karl1-306-mini-intein-audit — Release v1.0.0 (id 499172998): https://github.com/jacobach5025-blip/karl1-306-mini-intein-audit/releases/tag/v1.0.0
+doi: "10.5281/zenodo.25675977"
+url: "https://github.com/jacobach5025-blip/karl1-306-mini-intein-audit"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25675977"
+    description: "Version DOI of v1.0.0 (this version)"
+  - type: doi
+    value: "10.5281/zenodo.25675976"
+    description: "Concept DOI (all versions; resolves to the latest version, v1.0.0)"
+  - type: url
+    value: "https://zenodo.org/records/25675977"
+    description: "Zenodo record (v1.0.0)"
+  - type: url
+    value: "https://github.com/jacobach5025-blip/karl1-306-mini-intein-audit/releases/tag/v1.0.0"
+    description: "GitHub Release v1.0.0"
+  - type: url
+    value: "https://github.com/jacobach5025-blip/karl1-306-mini-intein-audit"
+    description: "GitHub repository"
 # Related records: Claude Conjecture #306 https://conjectures.claude.com/genome-gazing/306 ; Zenodo triage 10.5281/zenodo.25577643 ; Burton et al. 2020 PNAS 10.1073/pnas.2003613117
 references:
   - type: article

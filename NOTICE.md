@@ -1,12 +1,12 @@
 # NOTICE — attribution, AF3 terms, prior-work respect and licence scope
 
-**Version 1.0.0 · 업데이트: 2026-12-27 13:20 KST**
+**Version 1.0.0 · 업데이트: 2026-12-27 13:32 KST**
 
-> **Status note (업데이트: 2026-12-27 13:20 KST).** This is the **local preprint package** for Claude Conjecture #306 (`publish/karl1-306-mini-intein-audit/`; not deposited, no DOI assigned). **Four** AlphaFold Server inputs were executed by the author: (i) `af3_karl1_Cintein_N12_complex.json` — KARL-1 C-intein(130) × N12 peptide `CLTPDTKVEILV`, seed **30601**, 5 models; (ii) `af3_karl1_Cintein_scramble12_complex.json` — C-intein(130) × composition-matched scramble12 `LLTCVTVIDPEK`, seed **30602**, 5 models; (iii) `af3_karl1_intein_fused_N12C_monomer.json` — N12+C130 fused 142-aa single chain, seed **30603**, 5 models; (iv) `af3_vidal_Cintein123_N16_poscontrol.json` — VidaL C-intein(123) × VidaL N16 `CLPKEAVVQIRLTKKG`, seed **30604**, 5 models — **20 models in total**.
+> **Status note (업데이트: 2026-12-27 13:32 KST).** This is the **public preprint package** — GitHub [jacobach5025-blip/karl1-306-mini-intein-audit](https://github.com/jacobach5025-blip/karl1-306-mini-intein-audit) (Release `v1.0.0`), archived on Zenodo at record [25675977](https://zenodo.org/records/25675977): **Version DOI [10.5281/zenodo.25675977](https://doi.org/10.5281/zenodo.25675977)** (Concept DOI [10.5281/zenodo.25675976](https://doi.org/10.5281/zenodo.25675976)). **Four** AlphaFold Server inputs were executed by the author: (i) `af3_karl1_Cintein_N12_complex.json` — KARL-1 C-intein(130) × N12 peptide `CLTPDTKVEILV`, seed **30601**, 5 models; (ii) `af3_karl1_Cintein_scramble12_complex.json` — C-intein(130) × composition-matched scramble12 `LLTCVTVIDPEK`, seed **30602**, 5 models; (iii) `af3_karl1_intein_fused_N12C_monomer.json` — N12+C130 fused 142-aa single chain, seed **30603**, 5 models; (iv) `af3_vidal_Cintein123_N16_poscontrol.json` — VidaL C-intein(123) × VidaL N16 `CLPKEAVVQIRLTKKG`, seed **30604**, 5 models — **20 models in total**.
 
 ## 1. Scope
 
-This package is the record of a computational preprint prepared on 2026-12-27 (KST) that independently audits Claude Conjecture #306 (KARL-1 split intein; 12-aa N-intein). It contains no new wet-lab data and has not been peer reviewed. **Author:** Gilboda (@gilboda1), Ph.D. · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561). **Status:** local package (not deposited; no DOI assigned).
+This package is the record of a computational preprint prepared on 2026-12-27 (KST) that independently audits Claude Conjecture #306 (KARL-1 split intein; 12-aa N-intein). It contains no new wet-lab data and has not been peer reviewed. **Author:** Gilboda (@gilboda1), Ph.D. · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561). **Status:** public preprint — GitHub Release `v1.0.0`; Zenodo record [25675977](https://zenodo.org/records/25675977) (v1.0.0 Version DOI [10.5281/zenodo.25675977](https://doi.org/10.5281/zenodo.25675977); Concept DOI [10.5281/zenodo.25675976](https://doi.org/10.5281/zenodo.25675976)).
 
 ## 2. AI collaboration notice
 

@@ -1,7 +1,12 @@
-# #306 KARL-1 — independent computational preprint package: a four-run, 20-model AlphaFold Server benchmark of a 12-residue N-intein docked to the 130-residue C-intein, plus a 73-genome Acinetobacter phage RNR insertion-site survey
+# #306 KARL-1 — independent computational preprint package: a four-run, 20-model AlphaFold Server benchmark of a 12-residue N-intein docked to the 130-residue C-intein, plus a 73-genome Acinetobacter phage RNR insertion-site survey (public preprint; Zenodo Version DOI 10.5281/zenodo.25675977; Concept DOI 10.5281/zenodo.25675976)
 
-**업데이트: 2026-12-27 13:20 KST** · **Version 1.0.0** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)** · **Status: local package (not deposited; no DOI assigned)**
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25675977-brightgreen.svg)](https://doi.org/10.5281/zenodo.25675977)
+[![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.25675976-blue.svg)](https://doi.org/10.5281/zenodo.25675976)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--7658--6561-A6CE39.svg)](https://orcid.org/0009-0007-7658-6561)
+
+**업데이트: 2026-12-27 13:32 KST** · **Version 1.0.0** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)** · **v1.0.0 Version DOI: [10.5281/zenodo.25675977](https://doi.org/10.5281/zenodo.25675977)** · **Concept DOI: [10.5281/zenodo.25675976](https://doi.org/10.5281/zenodo.25675976)** (all versions)
 **Author:** Gilboda (@gilboda1), Ph.D. · ORCID [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)
+**Status:** public preprint — GitHub [jacobach5025-blip/karl1-306-mini-intein-audit](https://github.com/jacobach5025-blip/karl1-306-mini-intein-audit) · Release [`v1.0.0`](https://github.com/jacobach5025-blip/karl1-306-mini-intein-audit/releases/tag/v1.0.0) · Zenodo record [25675977](https://zenodo.org/records/25675977) (v1.0.0)
 **Licence:** code MIT (`LICENSE`) · text, tables, figures CC BY 4.0 (`LICENSE-DATA`) · AF3-derived data under AlphaFold Server Output Terms of Use (`terms_of_use.md`)
 **English manuscript:** [`MANUSCRIPT.md`](MANUSCRIPT.md) · **Korean PDF:** [`MANUSCRIPT_KO.pdf`](MANUSCRIPT_KO.pdf)
 
@@ -62,7 +67,7 @@ It combines:
 | `MANUSCRIPT.md` | Full English manuscript (abstract, methods, results, limitations, references, Appendix A per-model table, Appendix B verdict table) |
 | `MANUSCRIPT_KO.pdf` | Korean manuscript PDF (ReportLab, Noto Sans/Serif KR; cover, document information table, version history, header/footer with `업데이트` stamp, all three figures and tables) |
 | `README.md` | This file |
-| `CITATION.cff` | Citation metadata (author: Gilboda (@gilboda1), Ph.D.; ORCID 0009-0007-7658-6561) |
+| `CITATION.cff` | Citation metadata (author: Gilboda (@gilboda1), Ph.D.; ORCID 0009-0007-7658-6561; v1.0.0 Version DOI 10.5281/zenodo.25675977; Concept DOI 10.5281/zenodo.25675976) |
 | `NOTICE.md` | Attribution, AI-collaboration notice, prior-work respect, AF3 terms, what the package does NOT claim |
 | `LICENSE`, `LICENSE-DATA` | MIT (code) · CC BY 4.0 (text, tables, figures) |
 | `terms_of_use.md` | AlphaFold Server Output Terms of Use (verbatim copy) |
