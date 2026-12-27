@@ -1,0 +1,2684 @@
+{
+ "af3_root": "/workspace/research/intein-306",
+ "job_checks": [
+  {
+   "run": "N12",
+   "seed": "30601",
+   "job_name": "KARL1_Cintein130__N12peptide",
+   "input_file": "af3_karl1_Cintein_N12_complex.json",
+   "match": true,
+   "chain_lengths": [
+    130,
+    12
+   ]
+  },
+  {
+   "run": "SCR",
+   "seed": "30602",
+   "job_name": "KARL1_Cintein130__N12scramble",
+   "input_file": "af3_karl1_Cintein_scramble12_complex.json",
+   "match": true,
+   "chain_lengths": [
+    130,
+    12
+   ]
+  },
+  {
+   "run": "FUSED",
+   "seed": "30603",
+   "job_name": "KARL1_intein_fused_142aa",
+   "input_file": "af3_karl1_intein_fused_N12C_monomer.json",
+   "match": true,
+   "chain_lengths": [
+    142
+   ]
+  },
+  {
+   "run": "VIDAL",
+   "seed": "30604",
+   "job_name": "VidaL_Cintein123__N16peptide",
+   "input_file": "af3_vidal_Cintein123_N16_poscontrol.json",
+   "match": true,
+   "chain_lengths": [
+    123,
+    16
+   ]
+  }
+ ],
+ "models": [
+  {
+   "run": "N12",
+   "run_label": "KARL1 C-intein(130) + N12 peptide CLTPDTKVEILV (test)",
+   "seed": "30601",
+   "model": 0,
+   "kind": "complex",
+   "n_total_residues": 142,
+   "peptide_len": 12,
+   "iptm": 0.95,
+   "ptm": 0.93,
+   "ranking_score": 1.01,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.13,
+   "chain_ptm": [
+    0.92,
+    0.04
+   ],
+   "chain_iptm": [
+    0.95,
+    0.95
+   ],
+   "chain_pair_iptm": [
+    [
+     0.92,
+     0.95
+    ],
+    [
+     0.95,
+     0.04
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76,
+     0.8
+    ],
+    [
+     0.8,
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": 0.8,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 98.72,
+   "cintein_plddt_ca_mean": 98.42,
+   "all_plddt_ca_mean": 98.44,
+   "peptide_plddt_ca_min": 96.97,
+   "peptide_plddt_ca_max": 98.99,
+   "cys_chain_res": "B:1",
+   "cys_ca_asp_ca_A": 4.68,
+   "cys_sg_his_nd1_A": 6.15,
+   "cys_ca_asn_ca_A": 7.8,
+   "min_interchain_heavy_atom_A": 2.57,
+   "peptide_contact_residues_4p5A": 12,
+   "cintein_contact_residues_4p5A": 33,
+   "cintein_contact_range_4p5A": "1-125",
+   "peptide_backbone_hbonds_3p5A": 17,
+   "peptide_beta_extended_residues": "8/10",
+   "peptide_beta_extended_fraction": 0.8,
+   "rmsd_to_run_m0_A": 0.0,
+   "rmsd_to_fused_m0_142CA_A": 0.62
+  },
+  {
+   "run": "N12",
+   "run_label": "KARL1 C-intein(130) + N12 peptide CLTPDTKVEILV (test)",
+   "seed": "30601",
+   "model": 1,
+   "kind": "complex",
+   "n_total_residues": 142,
+   "peptide_len": 12,
+   "iptm": 0.94,
+   "ptm": 0.92,
+   "ranking_score": 1.0,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.13,
+   "chain_ptm": [
+    0.92,
+    0.04
+   ],
+   "chain_iptm": [
+    0.94,
+    0.94
+   ],
+   "chain_pair_iptm": [
+    [
+     0.92,
+     0.94
+    ],
+    [
+     0.94,
+     0.04
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76,
+     0.81
+    ],
+    [
+     0.8,
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": 0.8,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 98.74,
+   "cintein_plddt_ca_mean": 98.46,
+   "all_plddt_ca_mean": 98.48,
+   "peptide_plddt_ca_min": 97.17,
+   "peptide_plddt_ca_max": 98.99,
+   "cys_chain_res": "B:1",
+   "cys_ca_asp_ca_A": 4.66,
+   "cys_sg_his_nd1_A": 6.12,
+   "cys_ca_asn_ca_A": 7.78,
+   "min_interchain_heavy_atom_A": 2.58,
+   "peptide_contact_residues_4p5A": 12,
+   "cintein_contact_residues_4p5A": 33,
+   "cintein_contact_range_4p5A": "1-125",
+   "peptide_backbone_hbonds_3p5A": 17,
+   "peptide_beta_extended_residues": "8/10",
+   "peptide_beta_extended_fraction": 0.8,
+   "rmsd_to_run_m0_A": 0.117,
+   "rmsd_to_fused_m0_142CA_A": 0.588
+  },
+  {
+   "run": "N12",
+   "run_label": "KARL1 C-intein(130) + N12 peptide CLTPDTKVEILV (test)",
+   "seed": "30601",
+   "model": 2,
+   "kind": "complex",
+   "n_total_residues": 142,
+   "peptide_len": 12,
+   "iptm": 0.94,
+   "ptm": 0.92,
+   "ranking_score": 1.0,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.13,
+   "chain_ptm": [
+    0.92,
+    0.04
+   ],
+   "chain_iptm": [
+    0.94,
+    0.94
+   ],
+   "chain_pair_iptm": [
+    [
+     0.92,
+     0.94
+    ],
+    [
+     0.94,
+     0.04
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76,
+     0.81
+    ],
+    [
+     0.8,
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": 0.8,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 98.72,
+   "cintein_plddt_ca_mean": 98.4,
+   "all_plddt_ca_mean": 98.42,
+   "peptide_plddt_ca_min": 96.97,
+   "peptide_plddt_ca_max": 98.99,
+   "cys_chain_res": "B:1",
+   "cys_ca_asp_ca_A": 4.76,
+   "cys_sg_his_nd1_A": 6.02,
+   "cys_ca_asn_ca_A": 7.82,
+   "min_interchain_heavy_atom_A": 2.63,
+   "peptide_contact_residues_4p5A": 12,
+   "cintein_contact_residues_4p5A": 33,
+   "cintein_contact_range_4p5A": "1-125",
+   "peptide_backbone_hbonds_3p5A": 17,
+   "peptide_beta_extended_residues": "8/10",
+   "peptide_beta_extended_fraction": 0.8,
+   "rmsd_to_run_m0_A": 0.18,
+   "rmsd_to_fused_m0_142CA_A": 0.622
+  },
+  {
+   "run": "N12",
+   "run_label": "KARL1 C-intein(130) + N12 peptide CLTPDTKVEILV (test)",
+   "seed": "30601",
+   "model": 3,
+   "kind": "complex",
+   "n_total_residues": 142,
+   "peptide_len": 12,
+   "iptm": 0.94,
+   "ptm": 0.92,
+   "ranking_score": 1.0,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.13,
+   "chain_ptm": [
+    0.91,
+    0.04
+   ],
+   "chain_iptm": [
+    0.94,
+    0.94
+   ],
+   "chain_pair_iptm": [
+    [
+     0.91,
+     0.94
+    ],
+    [
+     0.94,
+     0.04
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76,
+     0.81
+    ],
+    [
+     0.8,
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": 0.8,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 98.71,
+   "cintein_plddt_ca_mean": 98.44,
+   "all_plddt_ca_mean": 98.47,
+   "peptide_plddt_ca_min": 96.97,
+   "peptide_plddt_ca_max": 98.99,
+   "cys_chain_res": "B:1",
+   "cys_ca_asp_ca_A": 4.71,
+   "cys_sg_his_nd1_A": 6.13,
+   "cys_ca_asn_ca_A": 7.8,
+   "min_interchain_heavy_atom_A": 2.58,
+   "peptide_contact_residues_4p5A": 12,
+   "cintein_contact_residues_4p5A": 33,
+   "cintein_contact_range_4p5A": "1-125",
+   "peptide_backbone_hbonds_3p5A": 18,
+   "peptide_beta_extended_residues": "8/10",
+   "peptide_beta_extended_fraction": 0.8,
+   "rmsd_to_run_m0_A": 0.158,
+   "rmsd_to_fused_m0_142CA_A": 0.599
+  },
+  {
+   "run": "N12",
+   "run_label": "KARL1 C-intein(130) + N12 peptide CLTPDTKVEILV (test)",
+   "seed": "30601",
+   "model": 4,
+   "kind": "complex",
+   "n_total_residues": 142,
+   "peptide_len": 12,
+   "iptm": 0.94,
+   "ptm": 0.92,
+   "ranking_score": 1.0,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.12,
+   "chain_ptm": [
+    0.92,
+    0.04
+   ],
+   "chain_iptm": [
+    0.94,
+    0.94
+   ],
+   "chain_pair_iptm": [
+    [
+     0.92,
+     0.94
+    ],
+    [
+     0.94,
+     0.04
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76,
+     0.81
+    ],
+    [
+     0.8,
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": 0.8,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 98.7,
+   "cintein_plddt_ca_mean": 98.4,
+   "all_plddt_ca_mean": 98.43,
+   "peptide_plddt_ca_min": 96.77,
+   "peptide_plddt_ca_max": 98.99,
+   "cys_chain_res": "B:1",
+   "cys_ca_asp_ca_A": 4.65,
+   "cys_sg_his_nd1_A": 6.04,
+   "cys_ca_asn_ca_A": 7.8,
+   "min_interchain_heavy_atom_A": 2.64,
+   "peptide_contact_residues_4p5A": 12,
+   "cintein_contact_residues_4p5A": 33,
+   "cintein_contact_range_4p5A": "1-125",
+   "peptide_backbone_hbonds_3p5A": 18,
+   "peptide_beta_extended_residues": "8/10",
+   "peptide_beta_extended_fraction": 0.8,
+   "rmsd_to_run_m0_A": 0.124,
+   "rmsd_to_fused_m0_142CA_A": 0.591
+  },
+  {
+   "run": "SCR",
+   "run_label": "KARL1 C-intein(130) + scramble12 LLTCVTVIDPEK (composition-matched negative control)",
+   "seed": "30602",
+   "model": 0,
+   "kind": "complex",
+   "n_total_residues": 142,
+   "peptide_len": 12,
+   "iptm": 0.77,
+   "ptm": 0.88,
+   "ranking_score": 0.86,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.13,
+   "chain_ptm": [
+    0.9,
+    0.03
+   ],
+   "chain_iptm": [
+    0.77,
+    0.77
+   ],
+   "chain_pair_iptm": [
+    [
+     0.9,
+     0.77
+    ],
+    [
+     0.77,
+     0.03
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76,
+     1.91
+    ],
+    [
+     2.64,
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": 1.91,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 83.6,
+   "cintein_plddt_ca_mean": 96.49,
+   "all_plddt_ca_mean": 95.4,
+   "peptide_plddt_ca_min": 71.41,
+   "peptide_plddt_ca_max": 90.55,
+   "cys_chain_res": "B:4",
+   "cys_ca_asp_ca_A": 11.99,
+   "cys_sg_his_nd1_A": 15.16,
+   "cys_ca_asn_ca_A": 13.76,
+   "min_interchain_heavy_atom_A": 2.27,
+   "peptide_contact_residues_4p5A": 10,
+   "cintein_contact_residues_4p5A": 30,
+   "cintein_contact_range_4p5A": "1-128",
+   "peptide_backbone_hbonds_3p5A": 16,
+   "peptide_beta_extended_residues": "7/10",
+   "peptide_beta_extended_fraction": 0.7,
+   "rmsd_to_run_m0_A": 0.0,
+   "rmsd_to_fused_m0_142CA_A": null
+  },
+  {
+   "run": "SCR",
+   "run_label": "KARL1 C-intein(130) + scramble12 LLTCVTVIDPEK (composition-matched negative control)",
+   "seed": "30602",
+   "model": 1,
+   "kind": "complex",
+   "n_total_residues": 142,
+   "peptide_len": 12,
+   "iptm": 0.77,
+   "ptm": 0.89,
+   "ranking_score": 0.86,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.13,
+   "chain_ptm": [
+    0.89,
+    0.03
+   ],
+   "chain_iptm": [
+    0.77,
+    0.77
+   ],
+   "chain_pair_iptm": [
+    [
+     0.89,
+     0.77
+    ],
+    [
+     0.77,
+     0.03
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76,
+     1.69
+    ],
+    [
+     2.28,
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": 1.69,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 84.2,
+   "cintein_plddt_ca_mean": 96.64,
+   "all_plddt_ca_mean": 95.59,
+   "peptide_plddt_ca_min": 72.51,
+   "peptide_plddt_ca_max": 91.35,
+   "cys_chain_res": "B:4",
+   "cys_ca_asp_ca_A": 12.02,
+   "cys_sg_his_nd1_A": 15.11,
+   "cys_ca_asn_ca_A": 14.3,
+   "min_interchain_heavy_atom_A": 2.62,
+   "peptide_contact_residues_4p5A": 11,
+   "cintein_contact_residues_4p5A": 29,
+   "cintein_contact_range_4p5A": "1-125",
+   "peptide_backbone_hbonds_3p5A": 16,
+   "peptide_beta_extended_residues": "7/10",
+   "peptide_beta_extended_fraction": 0.7,
+   "rmsd_to_run_m0_A": 0.25,
+   "rmsd_to_fused_m0_142CA_A": null
+  },
+  {
+   "run": "SCR",
+   "run_label": "KARL1 C-intein(130) + scramble12 LLTCVTVIDPEK (composition-matched negative control)",
+   "seed": "30602",
+   "model": 2,
+   "kind": "complex",
+   "n_total_residues": 142,
+   "peptide_len": 12,
+   "iptm": 0.77,
+   "ptm": 0.88,
+   "ranking_score": 0.85,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.12,
+   "chain_ptm": [
+    0.89,
+    0.03
+   ],
+   "chain_iptm": [
+    0.77,
+    0.77
+   ],
+   "chain_pair_iptm": [
+    [
+     0.89,
+     0.77
+    ],
+    [
+     0.77,
+     0.03
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76,
+     1.75
+    ],
+    [
+     2.48,
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": 1.75,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 83.0,
+   "cintein_plddt_ca_mean": 96.3,
+   "all_plddt_ca_mean": 95.17,
+   "peptide_plddt_ca_min": 70.61,
+   "peptide_plddt_ca_max": 90.45,
+   "cys_chain_res": "B:4",
+   "cys_ca_asp_ca_A": 11.93,
+   "cys_sg_his_nd1_A": 15.12,
+   "cys_ca_asn_ca_A": 14.22,
+   "min_interchain_heavy_atom_A": 2.44,
+   "peptide_contact_residues_4p5A": 11,
+   "cintein_contact_residues_4p5A": 30,
+   "cintein_contact_range_4p5A": "1-128",
+   "peptide_backbone_hbonds_3p5A": 16,
+   "peptide_beta_extended_residues": "7/10",
+   "peptide_beta_extended_fraction": 0.7,
+   "rmsd_to_run_m0_A": 0.234,
+   "rmsd_to_fused_m0_142CA_A": null
+  },
+  {
+   "run": "SCR",
+   "run_label": "KARL1 C-intein(130) + scramble12 LLTCVTVIDPEK (composition-matched negative control)",
+   "seed": "30602",
+   "model": 3,
+   "kind": "complex",
+   "n_total_residues": 142,
+   "peptide_len": 12,
+   "iptm": 0.74,
+   "ptm": 0.88,
+   "ranking_score": 0.83,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.13,
+   "chain_ptm": [
+    0.89,
+    0.03
+   ],
+   "chain_iptm": [
+    0.74,
+    0.74
+   ],
+   "chain_pair_iptm": [
+    [
+     0.89,
+     0.74
+    ],
+    [
+     0.74,
+     0.03
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76,
+     2.14
+    ],
+    [
+     3.02,
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": 2.14,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 81.4,
+   "cintein_plddt_ca_mean": 96.2,
+   "all_plddt_ca_mean": 94.95,
+   "peptide_plddt_ca_min": 68.61,
+   "peptide_plddt_ca_max": 89.05,
+   "cys_chain_res": "B:4",
+   "cys_ca_asp_ca_A": 12.03,
+   "cys_sg_his_nd1_A": 15.07,
+   "cys_ca_asn_ca_A": 13.7,
+   "min_interchain_heavy_atom_A": 2.52,
+   "peptide_contact_residues_4p5A": 11,
+   "cintein_contact_residues_4p5A": 30,
+   "cintein_contact_range_4p5A": "1-128",
+   "peptide_backbone_hbonds_3p5A": 15,
+   "peptide_beta_extended_residues": "7/10",
+   "peptide_beta_extended_fraction": 0.7,
+   "rmsd_to_run_m0_A": 0.243,
+   "rmsd_to_fused_m0_142CA_A": null
+  },
+  {
+   "run": "SCR",
+   "run_label": "KARL1 C-intein(130) + scramble12 LLTCVTVIDPEK (composition-matched negative control)",
+   "seed": "30602",
+   "model": 4,
+   "kind": "complex",
+   "n_total_residues": 142,
+   "peptide_len": 12,
+   "iptm": 0.74,
+   "ptm": 0.87,
+   "ranking_score": 0.83,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.13,
+   "chain_ptm": [
+    0.89,
+    0.03
+   ],
+   "chain_iptm": [
+    0.74,
+    0.74
+   ],
+   "chain_pair_iptm": [
+    [
+     0.89,
+     0.74
+    ],
+    [
+     0.74,
+     0.03
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76,
+     2.21
+    ],
+    [
+     3.14,
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": 2.21,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 80.59,
+   "cintein_plddt_ca_mean": 96.03,
+   "all_plddt_ca_mean": 94.72,
+   "peptide_plddt_ca_min": 67.01,
+   "peptide_plddt_ca_max": 88.85,
+   "cys_chain_res": "B:4",
+   "cys_ca_asp_ca_A": 12.12,
+   "cys_sg_his_nd1_A": 15.11,
+   "cys_ca_asn_ca_A": 13.87,
+   "min_interchain_heavy_atom_A": 2.48,
+   "peptide_contact_residues_4p5A": 10,
+   "cintein_contact_residues_4p5A": 29,
+   "cintein_contact_range_4p5A": "1-125",
+   "peptide_backbone_hbonds_3p5A": 15,
+   "peptide_beta_extended_residues": "7/10",
+   "peptide_beta_extended_fraction": 0.7,
+   "rmsd_to_run_m0_A": 0.21,
+   "rmsd_to_fused_m0_142CA_A": null
+  },
+  {
+   "run": "FUSED",
+   "run_label": "KARL1 N12 + C-intein fused 142 aa (single-chain reference)",
+   "seed": "30603",
+   "model": 0,
+   "kind": "monomer",
+   "n_total_residues": 142,
+   "peptide_len": 12,
+   "iptm": null,
+   "ptm": 0.93,
+   "ranking_score": 0.93,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.0,
+   "chain_ptm": [
+    0.93
+   ],
+   "chain_iptm": [
+    null
+   ],
+   "chain_pair_iptm": [
+    [
+     0.93
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": null,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 96.48,
+   "cintein_plddt_ca_mean": 97.37,
+   "all_plddt_ca_mean": 97.29,
+   "peptide_plddt_ca_min": 93.45,
+   "peptide_plddt_ca_max": 97.85,
+   "cys_chain_res": "A:1",
+   "cys_ca_asp_ca_A": 4.78,
+   "cys_sg_his_nd1_A": 5.85,
+   "cys_ca_asn_ca_A": 7.81,
+   "min_interchain_heavy_atom_A": null,
+   "peptide_contact_residues_4p5A": null,
+   "cintein_contact_residues_4p5A": null,
+   "cintein_contact_range_4p5A": null,
+   "peptide_backbone_hbonds_3p5A": null,
+   "peptide_beta_extended_residues": "8/10",
+   "peptide_beta_extended_fraction": 0.8,
+   "rmsd_to_run_m0_A": 0.0,
+   "rmsd_to_fused_m0_142CA_A": 0.62
+  },
+  {
+   "run": "FUSED",
+   "run_label": "KARL1 N12 + C-intein fused 142 aa (single-chain reference)",
+   "seed": "30603",
+   "model": 1,
+   "kind": "monomer",
+   "n_total_residues": 142,
+   "peptide_len": 12,
+   "iptm": null,
+   "ptm": 0.92,
+   "ranking_score": 0.92,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.0,
+   "chain_ptm": [
+    0.92
+   ],
+   "chain_iptm": [
+    null
+   ],
+   "chain_pair_iptm": [
+    [
+     0.92
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": null,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 96.26,
+   "cintein_plddt_ca_mean": 97.32,
+   "all_plddt_ca_mean": 97.23,
+   "peptide_plddt_ca_min": 92.85,
+   "peptide_plddt_ca_max": 97.65,
+   "cys_chain_res": "A:1",
+   "cys_ca_asp_ca_A": 4.77,
+   "cys_sg_his_nd1_A": 5.88,
+   "cys_ca_asn_ca_A": 7.75,
+   "min_interchain_heavy_atom_A": null,
+   "peptide_contact_residues_4p5A": null,
+   "cintein_contact_residues_4p5A": null,
+   "cintein_contact_range_4p5A": null,
+   "peptide_backbone_hbonds_3p5A": null,
+   "peptide_beta_extended_residues": "8/10",
+   "peptide_beta_extended_fraction": 0.8,
+   "rmsd_to_run_m0_A": 0.067,
+   "rmsd_to_fused_m0_142CA_A": 0.61
+  },
+  {
+   "run": "FUSED",
+   "run_label": "KARL1 N12 + C-intein fused 142 aa (single-chain reference)",
+   "seed": "30603",
+   "model": 2,
+   "kind": "monomer",
+   "n_total_residues": 142,
+   "peptide_len": 12,
+   "iptm": null,
+   "ptm": 0.92,
+   "ranking_score": 0.92,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.0,
+   "chain_ptm": [
+    0.92
+   ],
+   "chain_iptm": [
+    null
+   ],
+   "chain_pair_iptm": [
+    [
+     0.92
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": null,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 96.42,
+   "cintein_plddt_ca_mean": 97.27,
+   "all_plddt_ca_mean": 97.2,
+   "peptide_plddt_ca_min": 93.25,
+   "peptide_plddt_ca_max": 97.85,
+   "cys_chain_res": "A:1",
+   "cys_ca_asp_ca_A": 4.84,
+   "cys_sg_his_nd1_A": 5.83,
+   "cys_ca_asn_ca_A": 7.63,
+   "min_interchain_heavy_atom_A": null,
+   "peptide_contact_residues_4p5A": null,
+   "cintein_contact_residues_4p5A": null,
+   "cintein_contact_range_4p5A": null,
+   "peptide_backbone_hbonds_3p5A": null,
+   "peptide_beta_extended_residues": "8/10",
+   "peptide_beta_extended_fraction": 0.8,
+   "rmsd_to_run_m0_A": 0.1,
+   "rmsd_to_fused_m0_142CA_A": 0.631
+  },
+  {
+   "run": "FUSED",
+   "run_label": "KARL1 N12 + C-intein fused 142 aa (single-chain reference)",
+   "seed": "30603",
+   "model": 3,
+   "kind": "monomer",
+   "n_total_residues": 142,
+   "peptide_len": 12,
+   "iptm": null,
+   "ptm": 0.92,
+   "ranking_score": 0.92,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.0,
+   "chain_ptm": [
+    0.92
+   ],
+   "chain_iptm": [
+    null
+   ],
+   "chain_pair_iptm": [
+    [
+     0.92
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": null,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 96.47,
+   "cintein_plddt_ca_mean": 97.31,
+   "all_plddt_ca_mean": 97.24,
+   "peptide_plddt_ca_min": 92.75,
+   "peptide_plddt_ca_max": 97.85,
+   "cys_chain_res": "A:1",
+   "cys_ca_asp_ca_A": 4.59,
+   "cys_sg_his_nd1_A": 5.86,
+   "cys_ca_asn_ca_A": 7.45,
+   "min_interchain_heavy_atom_A": null,
+   "peptide_contact_residues_4p5A": null,
+   "cintein_contact_residues_4p5A": null,
+   "cintein_contact_range_4p5A": null,
+   "peptide_backbone_hbonds_3p5A": null,
+   "peptide_beta_extended_residues": "8/10",
+   "peptide_beta_extended_fraction": 0.8,
+   "rmsd_to_run_m0_A": 0.11,
+   "rmsd_to_fused_m0_142CA_A": 0.635
+  },
+  {
+   "run": "FUSED",
+   "run_label": "KARL1 N12 + C-intein fused 142 aa (single-chain reference)",
+   "seed": "30603",
+   "model": 4,
+   "kind": "monomer",
+   "n_total_residues": 142,
+   "peptide_len": 12,
+   "iptm": null,
+   "ptm": 0.92,
+   "ranking_score": 0.92,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.0,
+   "chain_ptm": [
+    0.92
+   ],
+   "chain_iptm": [
+    null
+   ],
+   "chain_pair_iptm": [
+    [
+     0.92
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": null,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 96.36,
+   "cintein_plddt_ca_mean": 97.27,
+   "all_plddt_ca_mean": 97.2,
+   "peptide_plddt_ca_min": 92.55,
+   "peptide_plddt_ca_max": 97.75,
+   "cys_chain_res": "A:1",
+   "cys_ca_asp_ca_A": 4.68,
+   "cys_sg_his_nd1_A": 5.61,
+   "cys_ca_asn_ca_A": 7.63,
+   "min_interchain_heavy_atom_A": null,
+   "peptide_contact_residues_4p5A": null,
+   "cintein_contact_residues_4p5A": null,
+   "cintein_contact_range_4p5A": null,
+   "peptide_backbone_hbonds_3p5A": null,
+   "peptide_beta_extended_residues": "8/10",
+   "peptide_beta_extended_fraction": 0.8,
+   "rmsd_to_run_m0_A": 0.106,
+   "rmsd_to_fused_m0_142CA_A": 0.621
+  },
+  {
+   "run": "VIDAL",
+   "run_label": "VidaL C-intein(123) + N16 peptide CLPKEAVVQIRLTKKG (positive control)",
+   "seed": "30604",
+   "model": 0,
+   "kind": "complex",
+   "n_total_residues": 139,
+   "peptide_len": 16,
+   "iptm": 0.93,
+   "ptm": 0.93,
+   "ranking_score": 1.03,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.2,
+   "chain_ptm": [
+    0.92,
+    0.03
+   ],
+   "chain_iptm": [
+    0.93,
+    0.93
+   ],
+   "chain_pair_iptm": [
+    [
+     0.92,
+     0.93
+    ],
+    [
+     0.93,
+     0.03
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76,
+     0.79
+    ],
+    [
+     0.8,
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": 0.79,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 97.24,
+   "cintein_plddt_ca_mean": 98.55,
+   "all_plddt_ca_mean": 98.4,
+   "peptide_plddt_ca_min": 84.35,
+   "peptide_plddt_ca_max": 98.98,
+   "cys_chain_res": "B:1",
+   "cys_ca_asp_ca_A": 4.75,
+   "cys_sg_his_nd1_A": 6.06,
+   "cys_ca_asn_ca_A": 7.05,
+   "min_interchain_heavy_atom_A": 2.72,
+   "peptide_contact_residues_4p5A": 15,
+   "cintein_contact_residues_4p5A": 37,
+   "cintein_contact_range_4p5A": "1-117",
+   "peptide_backbone_hbonds_3p5A": 22,
+   "peptide_beta_extended_residues": "12/14",
+   "peptide_beta_extended_fraction": 0.857,
+   "rmsd_to_run_m0_A": 0.0,
+   "rmsd_to_fused_m0_142CA_A": null
+  },
+  {
+   "run": "VIDAL",
+   "run_label": "VidaL C-intein(123) + N16 peptide CLPKEAVVQIRLTKKG (positive control)",
+   "seed": "30604",
+   "model": 1,
+   "kind": "complex",
+   "n_total_residues": 139,
+   "peptide_len": 16,
+   "iptm": 0.93,
+   "ptm": 0.93,
+   "ranking_score": 1.03,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.2,
+   "chain_ptm": [
+    0.92,
+    0.03
+   ],
+   "chain_iptm": [
+    0.93,
+    0.93
+   ],
+   "chain_pair_iptm": [
+    [
+     0.92,
+     0.93
+    ],
+    [
+     0.93,
+     0.03
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76,
+     0.79
+    ],
+    [
+     0.79,
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": 0.79,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 97.19,
+   "cintein_plddt_ca_mean": 98.55,
+   "all_plddt_ca_mean": 98.4,
+   "peptide_plddt_ca_min": 83.85,
+   "peptide_plddt_ca_max": 98.98,
+   "cys_chain_res": "B:1",
+   "cys_ca_asp_ca_A": 4.83,
+   "cys_sg_his_nd1_A": 5.97,
+   "cys_ca_asn_ca_A": 7.07,
+   "min_interchain_heavy_atom_A": 2.57,
+   "peptide_contact_residues_4p5A": 15,
+   "cintein_contact_residues_4p5A": 36,
+   "cintein_contact_range_4p5A": "1-117",
+   "peptide_backbone_hbonds_3p5A": 22,
+   "peptide_beta_extended_residues": "12/14",
+   "peptide_beta_extended_fraction": 0.857,
+   "rmsd_to_run_m0_A": 0.117,
+   "rmsd_to_fused_m0_142CA_A": null
+  },
+  {
+   "run": "VIDAL",
+   "run_label": "VidaL C-intein(123) + N16 peptide CLPKEAVVQIRLTKKG (positive control)",
+   "seed": "30604",
+   "model": 2,
+   "kind": "complex",
+   "n_total_residues": 139,
+   "peptide_len": 16,
+   "iptm": 0.93,
+   "ptm": 0.92,
+   "ranking_score": 1.03,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.2,
+   "chain_ptm": [
+    0.92,
+    0.03
+   ],
+   "chain_iptm": [
+    0.93,
+    0.93
+   ],
+   "chain_pair_iptm": [
+    [
+     0.92,
+     0.93
+    ],
+    [
+     0.93,
+     0.03
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76,
+     0.8
+    ],
+    [
+     0.8,
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": 0.8,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 97.21,
+   "cintein_plddt_ca_mean": 98.5,
+   "all_plddt_ca_mean": 98.35,
+   "peptide_plddt_ca_min": 84.15,
+   "peptide_plddt_ca_max": 98.98,
+   "cys_chain_res": "B:1",
+   "cys_ca_asp_ca_A": 4.83,
+   "cys_sg_his_nd1_A": 6.01,
+   "cys_ca_asn_ca_A": 6.78,
+   "min_interchain_heavy_atom_A": 2.75,
+   "peptide_contact_residues_4p5A": 15,
+   "cintein_contact_residues_4p5A": 37,
+   "cintein_contact_range_4p5A": "1-117",
+   "peptide_backbone_hbonds_3p5A": 23,
+   "peptide_beta_extended_residues": "12/14",
+   "peptide_beta_extended_fraction": 0.857,
+   "rmsd_to_run_m0_A": 0.15,
+   "rmsd_to_fused_m0_142CA_A": null
+  },
+  {
+   "run": "VIDAL",
+   "run_label": "VidaL C-intein(123) + N16 peptide CLPKEAVVQIRLTKKG (positive control)",
+   "seed": "30604",
+   "model": 3,
+   "kind": "complex",
+   "n_total_residues": 139,
+   "peptide_len": 16,
+   "iptm": 0.93,
+   "ptm": 0.92,
+   "ranking_score": 1.03,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.2,
+   "chain_ptm": [
+    0.92,
+    0.03
+   ],
+   "chain_iptm": [
+    0.93,
+    0.93
+   ],
+   "chain_pair_iptm": [
+    [
+     0.92,
+     0.93
+    ],
+    [
+     0.93,
+     0.03
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76,
+     0.8
+    ],
+    [
+     0.79,
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": 0.79,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 97.21,
+   "cintein_plddt_ca_mean": 98.56,
+   "all_plddt_ca_mean": 98.4,
+   "peptide_plddt_ca_min": 83.65,
+   "peptide_plddt_ca_max": 98.98,
+   "cys_chain_res": "B:1",
+   "cys_ca_asp_ca_A": 4.94,
+   "cys_sg_his_nd1_A": 6.2,
+   "cys_ca_asn_ca_A": 7.31,
+   "min_interchain_heavy_atom_A": 2.75,
+   "peptide_contact_residues_4p5A": 15,
+   "cintein_contact_residues_4p5A": 37,
+   "cintein_contact_range_4p5A": "1-117",
+   "peptide_backbone_hbonds_3p5A": 22,
+   "peptide_beta_extended_residues": "12/14",
+   "peptide_beta_extended_fraction": 0.857,
+   "rmsd_to_run_m0_A": 0.111,
+   "rmsd_to_fused_m0_142CA_A": null
+  },
+  {
+   "run": "VIDAL",
+   "run_label": "VidaL C-intein(123) + N16 peptide CLPKEAVVQIRLTKKG (positive control)",
+   "seed": "30604",
+   "model": 4,
+   "kind": "complex",
+   "n_total_residues": 139,
+   "peptide_len": 16,
+   "iptm": 0.93,
+   "ptm": 0.92,
+   "ranking_score": 1.03,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.2,
+   "chain_ptm": [
+    0.92,
+    0.03
+   ],
+   "chain_iptm": [
+    0.93,
+    0.93
+   ],
+   "chain_pair_iptm": [
+    [
+     0.92,
+     0.93
+    ],
+    [
+     0.93,
+     0.03
+    ]
+   ],
+   "chain_pair_pae_min": [
+    [
+     0.76,
+     0.8
+    ],
+    [
+     0.8,
+     0.76
+    ]
+   ],
+   "pae_min_crosschain_A": 0.8,
+   "pae_min_within_A": 0.76,
+   "peptide_plddt_ca_mean": 97.2,
+   "cintein_plddt_ca_mean": 98.55,
+   "all_plddt_ca_mean": 98.4,
+   "peptide_plddt_ca_min": 83.65,
+   "peptide_plddt_ca_max": 98.98,
+   "cys_chain_res": "B:1",
+   "cys_ca_asp_ca_A": 4.89,
+   "cys_sg_his_nd1_A": 6.26,
+   "cys_ca_asn_ca_A": 7.32,
+   "min_interchain_heavy_atom_A": 2.73,
+   "peptide_contact_residues_4p5A": 15,
+   "cintein_contact_residues_4p5A": 36,
+   "cintein_contact_range_4p5A": "1-117",
+   "peptide_backbone_hbonds_3p5A": 23,
+   "peptide_beta_extended_residues": "12/14",
+   "peptide_beta_extended_fraction": 0.857,
+   "rmsd_to_run_m0_A": 0.167,
+   "rmsd_to_fused_m0_142CA_A": null
+  }
+ ],
+ "kabsch": {
+  "within_run_CA_RMSD": {
+   "N12": [
+    [
+     0.0,
+     0.117,
+     0.18,
+     0.158,
+     0.124
+    ],
+    [
+     0.117,
+     0.0,
+     0.184,
+     0.128,
+     0.119
+    ],
+    [
+     0.18,
+     0.184,
+     0.0,
+     0.219,
+     0.123
+    ],
+    [
+     0.158,
+     0.128,
+     0.219,
+     0.0,
+     0.167
+    ],
+    [
+     0.124,
+     0.119,
+     0.123,
+     0.167,
+     0.0
+    ]
+   ],
+   "SCR": [
+    [
+     0.0,
+     0.25,
+     0.234,
+     0.243,
+     0.21
+    ],
+    [
+     0.25,
+     0.0,
+     0.129,
+     0.19,
+     0.17
+    ],
+    [
+     0.234,
+     0.129,
+     0.0,
+     0.185,
+     0.174
+    ],
+    [
+     0.243,
+     0.19,
+     0.185,
+     0.0,
+     0.13
+    ],
+    [
+     0.21,
+     0.17,
+     0.174,
+     0.13,
+     0.0
+    ]
+   ],
+   "FUSED": [
+    [
+     0.0,
+     0.067,
+     0.1,
+     0.11,
+     0.106
+    ],
+    [
+     0.067,
+     0.0,
+     0.102,
+     0.102,
+     0.108
+    ],
+    [
+     0.1,
+     0.102,
+     0.0,
+     0.093,
+     0.122
+    ],
+    [
+     0.11,
+     0.102,
+     0.093,
+     0.0,
+     0.11
+    ],
+    [
+     0.106,
+     0.108,
+     0.122,
+     0.11,
+     0.0
+    ]
+   ],
+   "VIDAL": [
+    [
+     0.0,
+     0.117,
+     0.15,
+     0.111,
+     0.167
+    ],
+    [
+     0.117,
+     0.0,
+     0.137,
+     0.103,
+     0.144
+    ],
+    [
+     0.15,
+     0.137,
+     0.0,
+     0.127,
+     0.176
+    ],
+    [
+     0.111,
+     0.103,
+     0.127,
+     0.0,
+     0.161
+    ],
+    [
+     0.167,
+     0.144,
+     0.176,
+     0.161,
+     0.0
+    ]
+   ]
+  },
+  "N12_vs_FUSED_142CA_RMSD": [
+   [
+    0.62,
+    0.61,
+    0.631,
+    0.635,
+    0.621
+   ],
+   [
+    0.588,
+    0.577,
+    0.599,
+    0.6,
+    0.58
+   ],
+   [
+    0.622,
+    0.609,
+    0.638,
+    0.634,
+    0.613
+   ],
+   [
+    0.599,
+    0.589,
+    0.606,
+    0.606,
+    0.589
+   ],
+   [
+    0.591,
+    0.58,
+    0.606,
+    0.609,
+    0.587
+   ]
+  ],
+  "N12_vs_FUSED_Cintein130_RMSD": [
+   [
+    0.63,
+    0.618,
+    0.642,
+    0.646,
+    0.63
+   ],
+   [
+    0.594,
+    0.582,
+    0.608,
+    0.608,
+    0.586
+   ],
+   [
+    0.623,
+    0.607,
+    0.641,
+    0.637,
+    0.613
+   ],
+   [
+    0.607,
+    0.595,
+    0.615,
+    0.614,
+    0.596
+   ],
+   [
+    0.597,
+    0.584,
+    0.613,
+    0.616,
+    0.592
+   ]
+  ],
+  "N12_vs_FUSED_N12peptide12_RMSD": [
+   [
+    0.344,
+    0.358,
+    0.339,
+    0.364,
+    0.368
+   ],
+   [
+    0.349,
+    0.364,
+    0.344,
+    0.371,
+    0.374
+   ],
+   [
+    0.399,
+    0.416,
+    0.395,
+    0.424,
+    0.43
+   ],
+   [
+    0.351,
+    0.365,
+    0.344,
+    0.376,
+    0.375
+   ],
+   [
+    0.338,
+    0.357,
+    0.335,
+    0.365,
+    0.371
+   ]
+  ]
+ },
+ "per_residue_deviation_N12_vs_FUSED": [
+  {
+   "fused_res": 1,
+   "resname": "C",
+   "region": "N12 (1-12)",
+   "dev_m0_m0_A": 0.146,
+   "dev_25pair_mean_A": 0.226,
+   "dev_25pair_max_A": 0.519
+  },
+  {
+   "fused_res": 2,
+   "resname": "L",
+   "region": "N12 (1-12)",
+   "dev_m0_m0_A": 0.154,
+   "dev_25pair_mean_A": 0.146,
+   "dev_25pair_max_A": 0.175
+  },
+  {
+   "fused_res": 3,
+   "resname": "T",
+   "region": "N12 (1-12)",
+   "dev_m0_m0_A": 0.144,
+   "dev_25pair_mean_A": 0.136,
+   "dev_25pair_max_A": 0.204
+  },
+  {
+   "fused_res": 4,
+   "resname": "P",
+   "region": "N12 (1-12)",
+   "dev_m0_m0_A": 0.104,
+   "dev_25pair_mean_A": 0.111,
+   "dev_25pair_max_A": 0.217
+  },
+  {
+   "fused_res": 5,
+   "resname": "D",
+   "region": "N12 (1-12)",
+   "dev_m0_m0_A": 0.154,
+   "dev_25pair_mean_A": 0.148,
+   "dev_25pair_max_A": 0.262
+  },
+  {
+   "fused_res": 6,
+   "resname": "T",
+   "region": "N12 (1-12)",
+   "dev_m0_m0_A": 0.12,
+   "dev_25pair_mean_A": 0.105,
+   "dev_25pair_max_A": 0.167
+  },
+  {
+   "fused_res": 7,
+   "resname": "K",
+   "region": "N12 (1-12)",
+   "dev_m0_m0_A": 0.214,
+   "dev_25pair_mean_A": 0.198,
+   "dev_25pair_max_A": 0.236
+  },
+  {
+   "fused_res": 8,
+   "resname": "V",
+   "region": "N12 (1-12)",
+   "dev_m0_m0_A": 0.157,
+   "dev_25pair_mean_A": 0.114,
+   "dev_25pair_max_A": 0.157
+  },
+  {
+   "fused_res": 9,
+   "resname": "E",
+   "region": "N12 (1-12)",
+   "dev_m0_m0_A": 0.362,
+   "dev_25pair_mean_A": 0.285,
+   "dev_25pair_max_A": 0.362
+  },
+  {
+   "fused_res": 10,
+   "resname": "I",
+   "region": "N12 (1-12)",
+   "dev_m0_m0_A": 0.278,
+   "dev_25pair_mean_A": 0.221,
+   "dev_25pair_max_A": 0.286
+  },
+  {
+   "fused_res": 11,
+   "resname": "L",
+   "region": "N12 (1-12)",
+   "dev_m0_m0_A": 0.71,
+   "dev_25pair_mean_A": 0.732,
+   "dev_25pair_max_A": 0.816
+  },
+  {
+   "fused_res": 12,
+   "resname": "V",
+   "region": "N12 (1-12)",
+   "dev_m0_m0_A": 1.423,
+   "dev_25pair_mean_A": 1.539,
+   "dev_25pair_max_A": 1.841
+  },
+  {
+   "fused_res": 13,
+   "resname": "M",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 6.195,
+   "dev_25pair_mean_A": 5.878,
+   "dev_25pair_max_A": 6.195
+  },
+  {
+   "fused_res": 14,
+   "resname": "Q",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.985,
+   "dev_25pair_mean_A": 0.874,
+   "dev_25pair_max_A": 1.141
+  },
+  {
+   "fused_res": 15,
+   "resname": "T",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.821,
+   "dev_25pair_mean_A": 0.786,
+   "dev_25pair_max_A": 0.864
+  },
+  {
+   "fused_res": 16,
+   "resname": "K",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.304,
+   "dev_25pair_mean_A": 0.324,
+   "dev_25pair_max_A": 0.502
+  },
+  {
+   "fused_res": 17,
+   "resname": "V",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.226,
+   "dev_25pair_mean_A": 0.198,
+   "dev_25pair_max_A": 0.337
+  },
+  {
+   "fused_res": 18,
+   "resname": "I",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.179,
+   "dev_25pair_mean_A": 0.161,
+   "dev_25pair_max_A": 0.267
+  },
+  {
+   "fused_res": 19,
+   "resname": "E",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.209,
+   "dev_25pair_mean_A": 0.175,
+   "dev_25pair_max_A": 0.302
+  },
+  {
+   "fused_res": 20,
+   "resname": "I",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.207,
+   "dev_25pair_mean_A": 0.191,
+   "dev_25pair_max_A": 0.273
+  },
+  {
+   "fused_res": 21,
+   "resname": "K",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.209,
+   "dev_25pair_mean_A": 0.234,
+   "dev_25pair_max_A": 0.303
+  },
+  {
+   "fused_res": 22,
+   "resname": "D",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.343,
+   "dev_25pair_mean_A": 0.343,
+   "dev_25pair_max_A": 0.468
+  },
+  {
+   "fused_res": 23,
+   "resname": "I",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.233,
+   "dev_25pair_mean_A": 0.236,
+   "dev_25pair_max_A": 0.332
+  },
+  {
+   "fused_res": 24,
+   "resname": "K",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.236,
+   "dev_25pair_mean_A": 0.249,
+   "dev_25pair_max_A": 0.377
+  },
+  {
+   "fused_res": 25,
+   "resname": "V",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.179,
+   "dev_25pair_mean_A": 0.201,
+   "dev_25pair_max_A": 0.281
+  },
+  {
+   "fused_res": 26,
+   "resname": "G",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.153,
+   "dev_25pair_mean_A": 0.18,
+   "dev_25pair_max_A": 0.248
+  },
+  {
+   "fused_res": 27,
+   "resname": "D",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.155,
+   "dev_25pair_mean_A": 0.155,
+   "dev_25pair_max_A": 0.232
+  },
+  {
+   "fused_res": 28,
+   "resname": "M",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.244,
+   "dev_25pair_mean_A": 0.201,
+   "dev_25pair_max_A": 0.337
+  },
+  {
+   "fused_res": 29,
+   "resname": "I",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.034,
+   "dev_25pair_mean_A": 0.075,
+   "dev_25pair_max_A": 0.121
+  },
+  {
+   "fused_res": 30,
+   "resname": "K",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.114,
+   "dev_25pair_mean_A": 0.142,
+   "dev_25pair_max_A": 0.197
+  },
+  {
+   "fused_res": 31,
+   "resname": "S",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.17,
+   "dev_25pair_mean_A": 0.191,
+   "dev_25pair_max_A": 0.257
+  },
+  {
+   "fused_res": 32,
+   "resname": "Y",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.183,
+   "dev_25pair_mean_A": 0.203,
+   "dev_25pair_max_A": 0.297
+  },
+  {
+   "fused_res": 33,
+   "resname": "E",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.325,
+   "dev_25pair_mean_A": 0.319,
+   "dev_25pair_max_A": 0.416
+  },
+  {
+   "fused_res": 34,
+   "resname": "D",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.442,
+   "dev_25pair_mean_A": 0.478,
+   "dev_25pair_max_A": 0.625
+  },
+  {
+   "fused_res": 35,
+   "resname": "N",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.399,
+   "dev_25pair_mean_A": 0.449,
+   "dev_25pair_max_A": 0.642
+  },
+  {
+   "fused_res": 36,
+   "resname": "K",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.245,
+   "dev_25pair_mean_A": 0.337,
+   "dev_25pair_max_A": 0.529
+  },
+  {
+   "fused_res": 37,
+   "resname": "V",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.137,
+   "dev_25pair_mean_A": 0.168,
+   "dev_25pair_max_A": 0.271
+  },
+  {
+   "fused_res": 38,
+   "resname": "V",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.057,
+   "dev_25pair_mean_A": 0.096,
+   "dev_25pair_max_A": 0.153
+  },
+  {
+   "fused_res": 39,
+   "resname": "Y",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.171,
+   "dev_25pair_mean_A": 0.142,
+   "dev_25pair_max_A": 0.294
+  },
+  {
+   "fused_res": 40,
+   "resname": "K",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.179,
+   "dev_25pair_mean_A": 0.165,
+   "dev_25pair_max_A": 0.313
+  },
+  {
+   "fused_res": 41,
+   "resname": "R",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.195,
+   "dev_25pair_mean_A": 0.176,
+   "dev_25pair_max_A": 0.325
+  },
+  {
+   "fused_res": 42,
+   "resname": "V",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.144,
+   "dev_25pair_mean_A": 0.16,
+   "dev_25pair_max_A": 0.266
+  },
+  {
+   "fused_res": 43,
+   "resname": "T",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.288,
+   "dev_25pair_mean_A": 0.263,
+   "dev_25pair_max_A": 0.393
+  },
+  {
+   "fused_res": 44,
+   "resname": "N",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.291,
+   "dev_25pair_mean_A": 0.255,
+   "dev_25pair_max_A": 0.4
+  },
+  {
+   "fused_res": 45,
+   "resname": "V",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.23,
+   "dev_25pair_mean_A": 0.21,
+   "dev_25pair_max_A": 0.335
+  },
+  {
+   "fused_res": 46,
+   "resname": "W",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.313,
+   "dev_25pair_mean_A": 0.239,
+   "dev_25pair_max_A": 0.536
+  },
+  {
+   "fused_res": 47,
+   "resname": "D",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.324,
+   "dev_25pair_mean_A": 0.268,
+   "dev_25pair_max_A": 0.458
+  },
+  {
+   "fused_res": 48,
+   "resname": "T",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.377,
+   "dev_25pair_mean_A": 0.257,
+   "dev_25pair_max_A": 0.389
+  },
+  {
+   "fused_res": 49,
+   "resname": "V",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.108,
+   "dev_25pair_mean_A": 0.146,
+   "dev_25pair_max_A": 0.274
+  },
+  {
+   "fused_res": 50,
+   "resname": "V",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.113,
+   "dev_25pair_mean_A": 0.136,
+   "dev_25pair_max_A": 0.242
+  },
+  {
+   "fused_res": 51,
+   "resname": "E",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.142,
+   "dev_25pair_mean_A": 0.17,
+   "dev_25pair_max_A": 0.278
+  },
+  {
+   "fused_res": 52,
+   "resname": "H",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.236,
+   "dev_25pair_mean_A": 0.221,
+   "dev_25pair_max_A": 0.313
+  },
+  {
+   "fused_res": 53,
+   "resname": "D",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.344,
+   "dev_25pair_mean_A": 0.432,
+   "dev_25pair_max_A": 0.624
+  },
+  {
+   "fused_res": 54,
+   "resname": "Q",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.282,
+   "dev_25pair_mean_A": 0.276,
+   "dev_25pair_max_A": 0.365
+  },
+  {
+   "fused_res": 55,
+   "resname": "Q",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.345,
+   "dev_25pair_mean_A": 0.312,
+   "dev_25pair_max_A": 0.41
+  },
+  {
+   "fused_res": 56,
+   "resname": "I",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.252,
+   "dev_25pair_mean_A": 0.217,
+   "dev_25pair_max_A": 0.31
+  },
+  {
+   "fused_res": 57,
+   "resname": "E",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.155,
+   "dev_25pair_mean_A": 0.147,
+   "dev_25pair_max_A": 0.211
+  },
+  {
+   "fused_res": 58,
+   "resname": "L",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.064,
+   "dev_25pair_mean_A": 0.097,
+   "dev_25pair_max_A": 0.148
+  },
+  {
+   "fused_res": 59,
+   "resname": "V",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.143,
+   "dev_25pair_mean_A": 0.192,
+   "dev_25pair_max_A": 0.278
+  },
+  {
+   "fused_res": 60,
+   "resname": "F",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.231,
+   "dev_25pair_mean_A": 0.272,
+   "dev_25pair_max_A": 0.346
+  },
+  {
+   "fused_res": 61,
+   "resname": "T",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.551,
+   "dev_25pair_mean_A": 0.599,
+   "dev_25pair_max_A": 0.687
+  },
+  {
+   "fused_res": 62,
+   "resname": "N",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.774,
+   "dev_25pair_mean_A": 0.835,
+   "dev_25pair_max_A": 0.978
+  },
+  {
+   "fused_res": 63,
+   "resname": "G",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.765,
+   "dev_25pair_mean_A": 0.812,
+   "dev_25pair_max_A": 0.889
+  },
+  {
+   "fused_res": 64,
+   "resname": "T",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.35,
+   "dev_25pair_mean_A": 0.405,
+   "dev_25pair_max_A": 0.477
+  },
+  {
+   "fused_res": 65,
+   "resname": "T",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.102,
+   "dev_25pair_mean_A": 0.124,
+   "dev_25pair_max_A": 0.158
+  },
+  {
+   "fused_res": 66,
+   "resname": "L",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.093,
+   "dev_25pair_mean_A": 0.116,
+   "dev_25pair_max_A": 0.162
+  },
+  {
+   "fused_res": 67,
+   "resname": "S",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.127,
+   "dev_25pair_mean_A": 0.129,
+   "dev_25pair_max_A": 0.174
+  },
+  {
+   "fused_res": 68,
+   "resname": "C",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.129,
+   "dev_25pair_mean_A": 0.125,
+   "dev_25pair_max_A": 0.166
+  },
+  {
+   "fused_res": 69,
+   "resname": "S",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.16,
+   "dev_25pair_mean_A": 0.129,
+   "dev_25pair_max_A": 0.201
+  },
+  {
+   "fused_res": 70,
+   "resname": "T",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.278,
+   "dev_25pair_mean_A": 0.21,
+   "dev_25pair_max_A": 0.324
+  },
+  {
+   "fused_res": 71,
+   "resname": "D",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.271,
+   "dev_25pair_mean_A": 0.198,
+   "dev_25pair_max_A": 0.314
+  },
+  {
+   "fused_res": 72,
+   "resname": "H",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.227,
+   "dev_25pair_mean_A": 0.199,
+   "dev_25pair_max_A": 0.251
+  },
+  {
+   "fused_res": 73,
+   "resname": "P",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.249,
+   "dev_25pair_mean_A": 0.195,
+   "dev_25pair_max_A": 0.25
+  },
+  {
+   "fused_res": 74,
+   "resname": "I",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.134,
+   "dev_25pair_mean_A": 0.108,
+   "dev_25pair_max_A": 0.143
+  },
+  {
+   "fused_res": 75,
+   "resname": "M",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.048,
+   "dev_25pair_mean_A": 0.06,
+   "dev_25pair_max_A": 0.089
+  },
+  {
+   "fused_res": 76,
+   "resname": "C",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.254,
+   "dev_25pair_mean_A": 0.186,
+   "dev_25pair_max_A": 0.288
+  },
+  {
+   "fused_res": 77,
+   "resname": "L",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.208,
+   "dev_25pair_mean_A": 0.194,
+   "dev_25pair_max_A": 0.376
+  },
+  {
+   "fused_res": 78,
+   "resname": "I",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.178,
+   "dev_25pair_mean_A": 0.291,
+   "dev_25pair_max_A": 0.697
+  },
+  {
+   "fused_res": 79,
+   "resname": "G",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.57,
+   "dev_25pair_mean_A": 0.745,
+   "dev_25pair_max_A": 1.577
+  },
+  {
+   "fused_res": 80,
+   "resname": "D",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 1.292,
+   "dev_25pair_mean_A": 1.174,
+   "dev_25pair_max_A": 1.548
+  },
+  {
+   "fused_res": 81,
+   "resname": "T",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.306,
+   "dev_25pair_mean_A": 0.357,
+   "dev_25pair_max_A": 0.706
+  },
+  {
+   "fused_res": 82,
+   "resname": "I",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.245,
+   "dev_25pair_mean_A": 0.218,
+   "dev_25pair_max_A": 0.421
+  },
+  {
+   "fused_res": 83,
+   "resname": "A",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.191,
+   "dev_25pair_mean_A": 0.138,
+   "dev_25pair_max_A": 0.263
+  },
+  {
+   "fused_res": 84,
+   "resname": "E",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.306,
+   "dev_25pair_mean_A": 0.205,
+   "dev_25pair_max_A": 0.362
+  },
+  {
+   "fused_res": 85,
+   "resname": "K",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.171,
+   "dev_25pair_mean_A": 0.116,
+   "dev_25pair_max_A": 0.196
+  },
+  {
+   "fused_res": 86,
+   "resname": "L",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.163,
+   "dev_25pair_mean_A": 0.163,
+   "dev_25pair_max_A": 0.261
+  },
+  {
+   "fused_res": 87,
+   "resname": "P",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.211,
+   "dev_25pair_mean_A": 0.215,
+   "dev_25pair_max_A": 0.313
+  },
+  {
+   "fused_res": 88,
+   "resname": "L",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.419,
+   "dev_25pair_mean_A": 0.4,
+   "dev_25pair_max_A": 0.516
+  },
+  {
+   "fused_res": 89,
+   "resname": "E",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.217,
+   "dev_25pair_mean_A": 0.231,
+   "dev_25pair_max_A": 0.313
+  },
+  {
+   "fused_res": 90,
+   "resname": "L",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.28,
+   "dev_25pair_mean_A": 0.295,
+   "dev_25pair_max_A": 0.378
+  },
+  {
+   "fused_res": 91,
+   "resname": "S",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.283,
+   "dev_25pair_mean_A": 0.294,
+   "dev_25pair_max_A": 0.393
+  },
+  {
+   "fused_res": 92,
+   "resname": "T",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.13,
+   "dev_25pair_mean_A": 0.179,
+   "dev_25pair_max_A": 0.274
+  },
+  {
+   "fused_res": 93,
+   "resname": "Y",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.189,
+   "dev_25pair_mean_A": 0.262,
+   "dev_25pair_max_A": 0.466
+  },
+  {
+   "fused_res": 94,
+   "resname": "D",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.173,
+   "dev_25pair_mean_A": 0.161,
+   "dev_25pair_max_A": 0.226
+  },
+  {
+   "fused_res": 95,
+   "resname": "M",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.115,
+   "dev_25pair_mean_A": 0.112,
+   "dev_25pair_max_A": 0.178
+  },
+  {
+   "fused_res": 96,
+   "resname": "V",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.27,
+   "dev_25pair_mean_A": 0.25,
+   "dev_25pair_max_A": 0.291
+  },
+  {
+   "fused_res": 97,
+   "resname": "L",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.235,
+   "dev_25pair_mean_A": 0.231,
+   "dev_25pair_max_A": 0.289
+  },
+  {
+   "fused_res": 98,
+   "resname": "C",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.156,
+   "dev_25pair_mean_A": 0.182,
+   "dev_25pair_max_A": 0.266
+  },
+  {
+   "fused_res": 99,
+   "resname": "D",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.141,
+   "dev_25pair_mean_A": 0.153,
+   "dev_25pair_max_A": 0.267
+  },
+  {
+   "fused_res": 100,
+   "resname": "S",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.211,
+   "dev_25pair_mean_A": 0.143,
+   "dev_25pair_max_A": 0.281
+  },
+  {
+   "fused_res": 101,
+   "resname": "G",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.36,
+   "dev_25pair_mean_A": 0.262,
+   "dev_25pair_max_A": 0.394
+  },
+  {
+   "fused_res": 102,
+   "resname": "I",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.349,
+   "dev_25pair_mean_A": 0.248,
+   "dev_25pair_max_A": 0.37
+  },
+  {
+   "fused_res": 103,
+   "resname": "T",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.197,
+   "dev_25pair_mean_A": 0.209,
+   "dev_25pair_max_A": 0.289
+  },
+  {
+   "fused_res": 104,
+   "resname": "F",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.227,
+   "dev_25pair_mean_A": 0.243,
+   "dev_25pair_max_A": 0.288
+  },
+  {
+   "fused_res": 105,
+   "resname": "L",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.218,
+   "dev_25pair_mean_A": 0.254,
+   "dev_25pair_max_A": 0.334
+  },
+  {
+   "fused_res": 106,
+   "resname": "D",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.274,
+   "dev_25pair_mean_A": 0.35,
+   "dev_25pair_max_A": 0.471
+  },
+  {
+   "fused_res": 107,
+   "resname": "E",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.155,
+   "dev_25pair_mean_A": 0.255,
+   "dev_25pair_max_A": 0.43
+  },
+  {
+   "fused_res": 108,
+   "resname": "V",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.141,
+   "dev_25pair_mean_A": 0.212,
+   "dev_25pair_max_A": 0.367
+  },
+  {
+   "fused_res": 109,
+   "resname": "K",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.126,
+   "dev_25pair_mean_A": 0.139,
+   "dev_25pair_max_A": 0.194
+  },
+  {
+   "fused_res": 110,
+   "resname": "R",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.29,
+   "dev_25pair_mean_A": 0.252,
+   "dev_25pair_max_A": 0.318
+  },
+  {
+   "fused_res": 111,
+   "resname": "P",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.44,
+   "dev_25pair_mean_A": 0.382,
+   "dev_25pair_max_A": 0.456
+  },
+  {
+   "fused_res": 112,
+   "resname": "T",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.556,
+   "dev_25pair_mean_A": 0.481,
+   "dev_25pair_max_A": 0.607
+  },
+  {
+   "fused_res": 113,
+   "resname": "N",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.359,
+   "dev_25pair_mean_A": 0.396,
+   "dev_25pair_max_A": 0.472
+  },
+  {
+   "fused_res": 114,
+   "resname": "P",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.345,
+   "dev_25pair_mean_A": 0.346,
+   "dev_25pair_max_A": 0.418
+  },
+  {
+   "fused_res": 115,
+   "resname": "I",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.093,
+   "dev_25pair_mean_A": 0.117,
+   "dev_25pair_max_A": 0.2
+  },
+  {
+   "fused_res": 116,
+   "resname": "G",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.273,
+   "dev_25pair_mean_A": 0.249,
+   "dev_25pair_max_A": 0.306
+  },
+  {
+   "fused_res": 117,
+   "resname": "Y",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.298,
+   "dev_25pair_mean_A": 0.262,
+   "dev_25pair_max_A": 0.298
+  },
+  {
+   "fused_res": 118,
+   "resname": "I",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.354,
+   "dev_25pair_mean_A": 0.296,
+   "dev_25pair_max_A": 0.361
+  },
+  {
+   "fused_res": 119,
+   "resname": "D",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.404,
+   "dev_25pair_mean_A": 0.351,
+   "dev_25pair_max_A": 0.613
+  },
+  {
+   "fused_res": 120,
+   "resname": "I",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.375,
+   "dev_25pair_mean_A": 0.32,
+   "dev_25pair_max_A": 0.502
+  },
+  {
+   "fused_res": 121,
+   "resname": "E",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.352,
+   "dev_25pair_mean_A": 0.304,
+   "dev_25pair_max_A": 0.467
+  },
+  {
+   "fused_res": 122,
+   "resname": "V",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.38,
+   "dev_25pair_mean_A": 0.31,
+   "dev_25pair_max_A": 0.494
+  },
+  {
+   "fused_res": 123,
+   "resname": "E",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.407,
+   "dev_25pair_mean_A": 0.293,
+   "dev_25pair_max_A": 0.523
+  },
+  {
+   "fused_res": 124,
+   "resname": "D",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.31,
+   "dev_25pair_mean_A": 0.234,
+   "dev_25pair_max_A": 0.368
+  },
+  {
+   "fused_res": 125,
+   "resname": "T",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.098,
+   "dev_25pair_mean_A": 0.099,
+   "dev_25pair_max_A": 0.188
+  },
+  {
+   "fused_res": 126,
+   "resname": "H",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.101,
+   "dev_25pair_mean_A": 0.15,
+   "dev_25pair_max_A": 0.213
+  },
+  {
+   "fused_res": 127,
+   "resname": "V",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.107,
+   "dev_25pair_mean_A": 0.076,
+   "dev_25pair_max_A": 0.12
+  },
+  {
+   "fused_res": 128,
+   "resname": "F",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.061,
+   "dev_25pair_mean_A": 0.088,
+   "dev_25pair_max_A": 0.123
+  },
+  {
+   "fused_res": 129,
+   "resname": "Y",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.056,
+   "dev_25pair_mean_A": 0.086,
+   "dev_25pair_max_A": 0.107
+  },
+  {
+   "fused_res": 130,
+   "resname": "A",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.14,
+   "dev_25pair_mean_A": 0.163,
+   "dev_25pair_max_A": 0.203
+  },
+  {
+   "fused_res": 131,
+   "resname": "A",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.161,
+   "dev_25pair_mean_A": 0.167,
+   "dev_25pair_max_A": 0.202
+  },
+  {
+   "fused_res": 132,
+   "resname": "T",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.279,
+   "dev_25pair_mean_A": 0.32,
+   "dev_25pair_max_A": 0.383
+  },
+  {
+   "fused_res": 133,
+   "resname": "S",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.399,
+   "dev_25pair_mean_A": 0.419,
+   "dev_25pair_max_A": 0.499
+  },
+  {
+   "fused_res": 134,
+   "resname": "G",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.555,
+   "dev_25pair_mean_A": 0.682,
+   "dev_25pair_max_A": 0.836
+  },
+  {
+   "fused_res": 135,
+   "resname": "T",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.473,
+   "dev_25pair_mean_A": 0.814,
+   "dev_25pair_max_A": 1.171
+  },
+  {
+   "fused_res": 136,
+   "resname": "D",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.238,
+   "dev_25pair_mean_A": 0.27,
+   "dev_25pair_max_A": 0.405
+  },
+  {
+   "fused_res": 137,
+   "resname": "M",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.161,
+   "dev_25pair_mean_A": 0.214,
+   "dev_25pair_max_A": 0.329
+  },
+  {
+   "fused_res": 138,
+   "resname": "V",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.168,
+   "dev_25pair_mean_A": 0.186,
+   "dev_25pair_max_A": 0.234
+  },
+  {
+   "fused_res": 139,
+   "resname": "L",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.079,
+   "dev_25pair_mean_A": 0.071,
+   "dev_25pair_max_A": 0.118
+  },
+  {
+   "fused_res": 140,
+   "resname": "T",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.115,
+   "dev_25pair_mean_A": 0.105,
+   "dev_25pair_max_A": 0.156
+  },
+  {
+   "fused_res": 141,
+   "resname": "H",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.186,
+   "dev_25pair_mean_A": 0.157,
+   "dev_25pair_max_A": 0.212
+  },
+  {
+   "fused_res": 142,
+   "resname": "N",
+   "region": "C-intein (13-142)",
+   "dev_m0_m0_A": 0.688,
+   "dev_25pair_mean_A": 0.655,
+   "dev_25pair_max_A": 0.908
+  }
+ ],
+ "per_residue_deviation_summary": {
+  "m0_m0_mean_A": 0.313,
+  "m0_m0_max_A": 6.195,
+  "m0_m0_argmax_fused_res": 13,
+  "m0_m0_N12_mean_A": 0.331,
+  "m0_m0_Cintein_mean_A": 0.311,
+  "m0_m0_rmsd_excl_fused_res13_A": 0.34,
+  "m0_m0_rmsd_excl_fused_res11_15_A": 0.297,
+  "25pair_mean_A": 0.311,
+  "25pair_max_A": 6.195,
+  "m0_m0_top10": [
+   {
+    "fused_res": 13,
+    "dev_A": 6.195
+   },
+   {
+    "fused_res": 12,
+    "dev_A": 1.423
+   },
+   {
+    "fused_res": 80,
+    "dev_A": 1.292
+   },
+   {
+    "fused_res": 14,
+    "dev_A": 0.985
+   },
+   {
+    "fused_res": 15,
+    "dev_A": 0.821
+   },
+   {
+    "fused_res": 62,
+    "dev_A": 0.774
+   },
+   {
+    "fused_res": 63,
+    "dev_A": 0.765
+   },
+   {
+    "fused_res": 11,
+    "dev_A": 0.71
+   },
+   {
+    "fused_res": 142,
+    "dev_A": 0.688
+   },
+   {
+    "fused_res": 79,
+    "dev_A": 0.57
+   }
+  ]
+ }
+}

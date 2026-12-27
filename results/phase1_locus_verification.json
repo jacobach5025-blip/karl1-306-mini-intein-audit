@@ -1,0 +1,77 @@
+{
+ "genome": {
+  "accession": "NC_049441.1",
+  "length_bp": 166560,
+  "n_CDS": 253
+ },
+ "frag1": {
+  "protein_id": "YP_009881478.1",
+  "start": 40953,
+  "end": 41849,
+  "nt": 897,
+  "aa": 298
+ },
+ "frag2": {
+  "protein_id": "YP_009881480.1",
+  "start": 42729,
+  "end": 44672,
+  "nt": 1944,
+  "aa": 647
+ },
+ "gap_ORF": {
+  "protein_id": "YP_009881479.1",
+  "start": 41849,
+  "end": 42748,
+  "nt": 900,
+  "aa": 299
+ },
+ "n_intein": {
+  "start": 41811,
+  "end": 41846,
+  "nt": 36,
+  "aa": "CLTPDTKVEILV",
+  "cys1_codon": "TGC",
+  "starts_C": true,
+  "length": 12
+ },
+ "stop_codon_frag1": {
+  "start": 41847,
+  "end": 41849,
+  "codon": "TAA"
+ },
+ "gap": {
+  "start": 41850,
+  "end": 42728,
+  "nt": 879
+ },
+ "c_intein": {
+  "start": 42729,
+  "end": 43118,
+  "nt": 390,
+  "length": 130,
+  "ends_HN": true
+ },
+ "plus1": {
+  "start": 43119,
+  "end": 43121,
+  "codon": "TGT",
+  "residue": "C"
+ },
+ "insertion": {
+  "start": 41811,
+  "end": 43118,
+  "nt": 1308,
+  "arithmetic": "36+3+879+390",
+  "codons": 436,
+  "in_frame": true
+ },
+ "spliced_product": {
+  "length": 803,
+  "intact_homolog": "UYL85993.1 (OP585103)",
+  "alignment_identity": 796,
+  "aligned_total": 803,
+  "identity_pct": 99.13,
+  "gap_positions": 0,
+  "n12_best_local_blosum62_score": 17.0
+ }
+}

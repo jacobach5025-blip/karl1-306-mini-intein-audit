@@ -1,0 +1,50 @@
+{
+ "genomes_total": 73,
+ "genomes_with_insertion_site_motif_CSQGGIRK": 60,
+ "intact": 59,
+ "intact_lengths": {
+  "803": 56,
+  "750": 1,
+  "804": 2
+ },
+ "split": [
+  [
+   "MH713599",
+   "AXY82679.1",
+   647
+  ]
+ ],
+ "context_counts": [
+  [
+   "AAVHSCSQGGIRKGSATAYW",
+   33
+  ],
+  [
+   "AAVHSCSQGGIRKGSATCYW",
+   19
+  ],
+  [
+   "AAVHSCSQGGIRKGSATMYW",
+   3
+  ],
+  [
+   "TGVHSCSQGGIRKGSATCYW",
+   2
+  ],
+  [
+   "SAVHCCSQGGIRKGSATMFF",
+   1
+  ],
+  [
+   "VLTHNCSQGGIRKGSATCYW",
+   1
+  ],
+  [
+   "AAVHSCSQGGIRKGSATTYW",
+   1
+  ]
+ ],
+ "plus1_residue": {
+  "C": 60
+ }
+}

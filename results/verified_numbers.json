@@ -1,0 +1,305 @@
+{
+ "n_models": 20,
+ "runs": {
+  "N12": {
+   "ipTM": [
+    0.94,
+    0.95
+   ],
+   "pTM": [
+    0.92,
+    0.93
+   ],
+   "pae_min_crosschain_A": [
+    0.8,
+    0.8
+   ],
+   "peptide_plddt_ca": [
+    98.7,
+    98.74
+   ],
+   "all_plddt_ca": [
+    98.42,
+    98.48
+   ],
+   "cys_ca_asp_ca_A": [
+    4.65,
+    4.76
+   ],
+   "cys_sg_his_nd1_A": [
+    6.02,
+    6.15
+   ],
+   "cys_ca_asn_ca_A": [
+    7.78,
+    7.82
+   ]
+  },
+  "SCR": {
+   "ipTM": [
+    0.74,
+    0.77
+   ],
+   "pTM": [
+    0.87,
+    0.89
+   ],
+   "pae_min_crosschain_A": [
+    1.69,
+    2.21
+   ],
+   "peptide_plddt_ca": [
+    80.59,
+    84.2
+   ],
+   "all_plddt_ca": [
+    94.72,
+    95.59
+   ],
+   "cys_ca_asp_ca_A": [
+    11.93,
+    12.12
+   ],
+   "cys_sg_his_nd1_A": [
+    15.07,
+    15.16
+   ],
+   "cys_ca_asn_ca_A": [
+    13.7,
+    14.3
+   ]
+  },
+  "FUSED": {
+   "ipTM": null,
+   "pTM": [
+    0.92,
+    0.93
+   ],
+   "pae_min_crosschain_A": null,
+   "peptide_plddt_ca": [
+    96.26,
+    96.48
+   ],
+   "all_plddt_ca": [
+    97.2,
+    97.29
+   ],
+   "cys_ca_asp_ca_A": [
+    4.59,
+    4.84
+   ],
+   "cys_sg_his_nd1_A": [
+    5.61,
+    5.88
+   ],
+   "cys_ca_asn_ca_A": [
+    7.45,
+    7.81
+   ]
+  },
+  "VIDAL": {
+   "ipTM": [
+    0.93,
+    0.93
+   ],
+   "pTM": [
+    0.92,
+    0.93
+   ],
+   "pae_min_crosschain_A": [
+    0.79,
+    0.8
+   ],
+   "peptide_plddt_ca": [
+    97.19,
+    97.24
+   ],
+   "all_plddt_ca": [
+    98.35,
+    98.4
+   ],
+   "cys_ca_asp_ca_A": [
+    4.75,
+    4.94
+   ],
+   "cys_sg_his_nd1_A": [
+    5.97,
+    6.26
+   ],
+   "cys_ca_asn_ca_A": [
+    6.78,
+    7.32
+   ]
+  }
+ },
+ "kabsch": {
+  "within_run_5x5_range_A": {
+   "N12": [
+    0.117,
+    0.219
+   ],
+   "SCR": [
+    0.129,
+    0.25
+   ],
+   "FUSED": [
+    0.067,
+    0.122
+   ],
+   "VIDAL": [
+    0.103,
+    0.176
+   ]
+  },
+  "N12_vs_FUSED_142CA_range_A": [
+   0.577,
+   0.638
+  ],
+  "N12_vs_FUSED_142CA_m0_m0_A": 0.62,
+  "N12_vs_FUSED_Cintein130_range_A": [
+   0.582,
+   0.646
+  ],
+  "N12_vs_FUSED_N12peptide12_range_A": [
+   0.335,
+   0.43
+  ],
+  "per_residue_deviation_summary": {
+   "m0_m0_mean_A": 0.313,
+   "m0_m0_max_A": 6.195,
+   "m0_m0_argmax_fused_res": 13,
+   "m0_m0_N12_mean_A": 0.331,
+   "m0_m0_Cintein_mean_A": 0.311,
+   "m0_m0_rmsd_excl_fused_res13_A": 0.34,
+   "m0_m0_rmsd_excl_fused_res11_15_A": 0.297,
+   "25pair_mean_A": 0.311,
+   "25pair_max_A": 6.195,
+   "m0_m0_top10": [
+    {
+     "fused_res": 13,
+     "dev_A": 6.195
+    },
+    {
+     "fused_res": 12,
+     "dev_A": 1.423
+    },
+    {
+     "fused_res": 80,
+     "dev_A": 1.292
+    },
+    {
+     "fused_res": 14,
+     "dev_A": 0.985
+    },
+    {
+     "fused_res": 15,
+     "dev_A": 0.821
+    },
+    {
+     "fused_res": 62,
+     "dev_A": 0.774
+    },
+    {
+     "fused_res": 63,
+     "dev_A": 0.765
+    },
+    {
+     "fused_res": 11,
+     "dev_A": 0.71
+    },
+    {
+     "fused_res": 142,
+     "dev_A": 0.688
+    },
+    {
+     "fused_res": 79,
+     "dev_A": 0.57
+    }
+   ]
+  }
+ },
+ "catalytic_collapse_SCR_minus_N12": {
+  "cys_ca_asp_ca_A": {
+   "scr_minus_n12_min": 7.17,
+   "scr_minus_n12_max": 7.47,
+   "delta_per_model": [
+    7.31,
+    7.36,
+    7.17,
+    7.32,
+    7.47
+   ]
+  },
+  "cys_sg_his_nd1_A": {
+   "scr_minus_n12_min": 8.92,
+   "scr_minus_n12_max": 9.14,
+   "delta_per_model": [
+    9.01,
+    8.99,
+    9.1,
+    8.94,
+    9.07
+   ]
+  },
+  "cys_ca_asn_ca_A": {
+   "scr_minus_n12_min": 5.88,
+   "scr_minus_n12_max": 6.52,
+   "delta_per_model": [
+    5.96,
+    6.52,
+    6.4,
+    5.9,
+    6.07
+   ]
+  }
+ },
+ "sha256": {
+  "af3_20model_table_csv": "22a5e05d6b5659e357be80d275b374b6b9491d368b6bbece952a0d9adde0cd86",
+  "af3_20model_table_json": "50a41b65cec3fe0b7fa8e1bfc999208f554e5d1381a70ffb8972f50513bd0b34"
+ },
+ "job_checks": [
+  {
+   "run": "N12",
+   "seed": "30601",
+   "job_name": "KARL1_Cintein130__N12peptide",
+   "input_file": "af3_karl1_Cintein_N12_complex.json",
+   "match": true,
+   "chain_lengths": [
+    130,
+    12
+   ]
+  },
+  {
+   "run": "SCR",
+   "seed": "30602",
+   "job_name": "KARL1_Cintein130__N12scramble",
+   "input_file": "af3_karl1_Cintein_scramble12_complex.json",
+   "match": true,
+   "chain_lengths": [
+    130,
+    12
+   ]
+  },
+  {
+   "run": "FUSED",
+   "seed": "30603",
+   "job_name": "KARL1_intein_fused_142aa",
+   "input_file": "af3_karl1_intein_fused_N12C_monomer.json",
+   "match": true,
+   "chain_lengths": [
+    142
+   ]
+  },
+  {
+   "run": "VIDAL",
+   "seed": "30604",
+   "job_name": "VidaL_Cintein123__N16peptide",
+   "input_file": "af3_vidal_Cintein123_N16_poscontrol.json",
+   "match": true,
+   "chain_lengths": [
+    123,
+    16
+   ]
+  }
+ ]
+}

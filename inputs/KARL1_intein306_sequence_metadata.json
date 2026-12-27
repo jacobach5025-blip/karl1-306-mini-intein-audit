@@ -1,0 +1,75 @@
+{
+ "updated": "2026-12-27 KST",
+ "source": "RefSeq NC_049441.1 / GenBank MH713599.1 (Acinetobacter phage KARL-1, 166,560 bp)",
+ "coordinates_1based": {
+  "CDS_frag1_YP_009881478.1": "40953..41849 (+), 897 nt = 298 aa + stop TAA",
+  "N_intein_12aa": "41811..41846 (36 nt) = codons 287-298 of YP_009881478.1",
+  "stop_codon_frag1": "41847..41849 (TAA)",
+  "gap_nt": "41850..42728 (879 nt)",
+  "gap_ORF_YP_009881479.1": "41849..42748 (+), 900 nt, 299 aa, DUF7487 (PF24308); overlaps stop by 1 nt and frag2 by 20 nt",
+  "CDS_frag2_YP_009881480.1": "42729..44672 (+), 1944 nt = 647 aa + stop TAA",
+  "C_intein_130aa": "42729..43118 (390 nt) = codons 1-130 of YP_009881480.1",
+  "plus1_codon": "43119..43121 (TGT, Cys) = codon 131 of YP_009881480.1",
+  "insertion_total_nt": "41811..43118 = 1308 nt (36 + 3 + 879 + 390) = 436 codons"
+ },
+ "sequences": {
+  "KARL1_NrdA_frag1_YP_009881478.1_298aa": {
+   "length": 298,
+   "sha256": "cd8f087b940687aa65f8aacd7b82becd64d43980bfde4cde7b60cec70b9396a9"
+  },
+  "KARL1_NrdA_frag2_YP_009881480.1_647aa": {
+   "length": 647,
+   "sha256": "62deced15d9ff32242f31e607c4782cd204563cf8722097eff6807b968961d61"
+  },
+  "KARL1_N_intein_12aa": {
+   "length": 12,
+   "sha256": "fb3634f5fa25b5bde20b599dd753598e5469cc6bee3a5fc534e866ce338f4453"
+  },
+  "KARL1_N_intein_12aa_scramble": {
+   "length": 12,
+   "sha256": "ed8145133587ed5cfe4a7256112772178f633a81ffa18258cab4b603d31dda5b"
+  },
+  "KARL1_C_intein_130aa": {
+   "length": 130,
+   "sha256": "b3355d09506a03fab17bfed8110d642206d2a99307a05fb1530ff0635687857c"
+  },
+  "KARL1_intein_fused_N12_C_142aa": {
+   "length": 142,
+   "sha256": "30da2a2698e08a78393406df2edc56817f95b9ee62f4b87d094890dff939a86d"
+  },
+  "KARL1_N_extein_286aa": {
+   "length": 286,
+   "sha256": "5943db44785be97d2385518dc338b0a3bc30235d66b5e92b9bc7d46fe9bb0939"
+  },
+  "KARL1_C_extein_517aa": {
+   "length": 517,
+   "sha256": "54c1536693af146c48c881259b2660bbafbd526d2af2703242d163bda083d757"
+  },
+  "KARL1_NrdA_spliced_803aa": {
+   "length": 803,
+   "sha256": "aea408d4dc63806d9b1e4c9c1554c9370b709a3de9189bfe5fe0fd44a034ef0b"
+  },
+  "VidaL_N_intein_16aa": {
+   "length": 16,
+   "sha256": "e8bd14ff660c65446b365363edfee369eae365a367498fab23a83797c1b39134"
+  },
+  "VidaL_C_intein_123aa": {
+   "length": 123,
+   "sha256": "0cb5036ad24d79135ac29eb3e66c537e79ad5dbccb564da785c625ada123e543"
+  }
+ },
+ "checks": {
+  "N12": "CLTPDTKVEILV",
+  "N12_starts_C": true,
+  "N12_has_His": false,
+  "C_intein_len": 130,
+  "C_intein_ends_HN": true,
+  "plus1_residue": "C",
+  "spliced_len": 803,
+  "scramble": "LLTCVTVIDPEK",
+  "scramble_composition_equal": true,
+  "VidaL_N16": "CLPKEAVVQIRLTKKG",
+  "VidaL_C123": 123,
+  "VidaL_C_ends_HN": true
+ }
+}

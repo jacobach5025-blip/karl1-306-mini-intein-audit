@@ -1,0 +1,19 @@
+[
+ {
+  "name": "KARL1_intein_fused_142aa",
+  "modelSeeds": [
+   "30603"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "CLTPDTKVEILVMQTKVIEIKDIKVGDMIKSYEDNKVVYKRVTNVWDTVVEHDQQIELVFTNGTTLSCSTDHPIMCLIGDTIAEKLPLELSTYDMVLCDSGITFLDEVKRPTNPIGYIDIEVEDTHVFYAATSGTDMVLTHN",
+     "count": 1,
+     "useStructureTemplate": true
+    }
+   }
+  ],
+  "dialect": "alphafoldserver",
+  "version": 3
+ }
+]

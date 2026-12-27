@@ -1,0 +1,831 @@
+{
+ "n_models": 20,
+ "runs": {
+  "N12": {
+   "iptm": {
+    "min": 0.94,
+    "max": 0.95,
+    "mean": 0.942,
+    "median": 0.94,
+    "n": 5
+   },
+   "ptm": {
+    "min": 0.92,
+    "max": 0.93,
+    "mean": 0.922,
+    "median": 0.92,
+    "n": 5
+   },
+   "pae_min_crosschain_A": {
+    "min": 0.8,
+    "max": 0.8,
+    "mean": 0.8,
+    "median": 0.8,
+    "n": 5
+   },
+   "peptide_plddt_ca_mean": {
+    "min": 98.7,
+    "max": 98.74,
+    "mean": 98.718,
+    "median": 98.72,
+    "n": 5
+   },
+   "cintein_plddt_ca_mean": {
+    "min": 98.4,
+    "max": 98.46,
+    "mean": 98.424,
+    "median": 98.42,
+    "n": 5
+   },
+   "all_plddt_ca_mean": {
+    "min": 98.42,
+    "max": 98.48,
+    "mean": 98.448,
+    "median": 98.44,
+    "n": 5
+   },
+   "cys_ca_asp_ca_A": {
+    "min": 4.65,
+    "max": 4.76,
+    "mean": 4.692,
+    "median": 4.68,
+    "n": 5
+   },
+   "cys_sg_his_nd1_A": {
+    "min": 6.02,
+    "max": 6.15,
+    "mean": 6.092,
+    "median": 6.12,
+    "n": 5
+   },
+   "cys_ca_asn_ca_A": {
+    "min": 7.78,
+    "max": 7.82,
+    "mean": 7.8,
+    "median": 7.8,
+    "n": 5
+   },
+   "min_interchain_heavy_atom_A": {
+    "min": 2.57,
+    "max": 2.64,
+    "mean": 2.6,
+    "median": 2.58,
+    "n": 5
+   },
+   "peptide_contact_residues_4p5A": {
+    "min": 12.0,
+    "max": 12.0,
+    "mean": 12.0,
+    "median": 12.0,
+    "n": 5
+   },
+   "peptide_backbone_hbonds_3p5A": {
+    "min": 17.0,
+    "max": 18.0,
+    "mean": 17.4,
+    "median": 17.0,
+    "n": 5
+   },
+   "rmsd_to_run_m0_A": {
+    "min": 0.0,
+    "max": 0.18,
+    "mean": 0.1158,
+    "median": 0.124,
+    "n": 5
+   },
+   "ranking_score": {
+    "min": 1.0,
+    "max": 1.01,
+    "mean": 1.002,
+    "median": 1.0,
+    "n": 5
+   },
+   "label": "KARL1 C-intein(130) + N12 peptide CLTPDTKVEILV (test)",
+   "seed": "30601",
+   "beta_extended": [
+    "8/10",
+    "8/10",
+    "8/10",
+    "8/10",
+    "8/10"
+   ]
+  },
+  "SCR": {
+   "iptm": {
+    "min": 0.74,
+    "max": 0.77,
+    "mean": 0.758,
+    "median": 0.77,
+    "n": 5
+   },
+   "ptm": {
+    "min": 0.87,
+    "max": 0.89,
+    "mean": 0.88,
+    "median": 0.88,
+    "n": 5
+   },
+   "pae_min_crosschain_A": {
+    "min": 1.69,
+    "max": 2.21,
+    "mean": 1.94,
+    "median": 1.91,
+    "n": 5
+   },
+   "peptide_plddt_ca_mean": {
+    "min": 80.59,
+    "max": 84.2,
+    "mean": 82.558,
+    "median": 83.0,
+    "n": 5
+   },
+   "cintein_plddt_ca_mean": {
+    "min": 96.03,
+    "max": 96.64,
+    "mean": 96.332,
+    "median": 96.3,
+    "n": 5
+   },
+   "all_plddt_ca_mean": {
+    "min": 94.72,
+    "max": 95.59,
+    "mean": 95.166,
+    "median": 95.17,
+    "n": 5
+   },
+   "cys_ca_asp_ca_A": {
+    "min": 11.93,
+    "max": 12.12,
+    "mean": 12.018,
+    "median": 12.02,
+    "n": 5
+   },
+   "cys_sg_his_nd1_A": {
+    "min": 15.07,
+    "max": 15.16,
+    "mean": 15.114,
+    "median": 15.11,
+    "n": 5
+   },
+   "cys_ca_asn_ca_A": {
+    "min": 13.7,
+    "max": 14.3,
+    "mean": 13.97,
+    "median": 13.87,
+    "n": 5
+   },
+   "min_interchain_heavy_atom_A": {
+    "min": 2.27,
+    "max": 2.62,
+    "mean": 2.466,
+    "median": 2.48,
+    "n": 5
+   },
+   "peptide_contact_residues_4p5A": {
+    "min": 10.0,
+    "max": 11.0,
+    "mean": 10.6,
+    "median": 11.0,
+    "n": 5
+   },
+   "peptide_backbone_hbonds_3p5A": {
+    "min": 15.0,
+    "max": 16.0,
+    "mean": 15.6,
+    "median": 16.0,
+    "n": 5
+   },
+   "rmsd_to_run_m0_A": {
+    "min": 0.0,
+    "max": 0.25,
+    "mean": 0.1874,
+    "median": 0.234,
+    "n": 5
+   },
+   "ranking_score": {
+    "min": 0.83,
+    "max": 0.86,
+    "mean": 0.846,
+    "median": 0.85,
+    "n": 5
+   },
+   "label": "KARL1 C-intein(130) + scramble12 LLTCVTVIDPEK (composition-matched negative control)",
+   "seed": "30602",
+   "beta_extended": [
+    "7/10",
+    "7/10",
+    "7/10",
+    "7/10",
+    "7/10"
+   ]
+  },
+  "FUSED": {
+   "iptm": null,
+   "ptm": {
+    "min": 0.92,
+    "max": 0.93,
+    "mean": 0.922,
+    "median": 0.92,
+    "n": 5
+   },
+   "pae_min_crosschain_A": null,
+   "peptide_plddt_ca_mean": {
+    "min": 96.26,
+    "max": 96.48,
+    "mean": 96.398,
+    "median": 96.42,
+    "n": 5
+   },
+   "cintein_plddt_ca_mean": {
+    "min": 97.27,
+    "max": 97.37,
+    "mean": 97.308,
+    "median": 97.31,
+    "n": 5
+   },
+   "all_plddt_ca_mean": {
+    "min": 97.2,
+    "max": 97.29,
+    "mean": 97.232,
+    "median": 97.23,
+    "n": 5
+   },
+   "cys_ca_asp_ca_A": {
+    "min": 4.59,
+    "max": 4.84,
+    "mean": 4.732,
+    "median": 4.77,
+    "n": 5
+   },
+   "cys_sg_his_nd1_A": {
+    "min": 5.61,
+    "max": 5.88,
+    "mean": 5.806,
+    "median": 5.85,
+    "n": 5
+   },
+   "cys_ca_asn_ca_A": {
+    "min": 7.45,
+    "max": 7.81,
+    "mean": 7.654,
+    "median": 7.63,
+    "n": 5
+   },
+   "min_interchain_heavy_atom_A": null,
+   "peptide_contact_residues_4p5A": null,
+   "peptide_backbone_hbonds_3p5A": null,
+   "rmsd_to_run_m0_A": {
+    "min": 0.0,
+    "max": 0.11,
+    "mean": 0.0766,
+    "median": 0.1,
+    "n": 5
+   },
+   "ranking_score": {
+    "min": 0.92,
+    "max": 0.93,
+    "mean": 0.922,
+    "median": 0.92,
+    "n": 5
+   },
+   "label": "KARL1 N12 + C-intein fused 142 aa (single-chain reference)",
+   "seed": "30603",
+   "beta_extended": [
+    "8/10",
+    "8/10",
+    "8/10",
+    "8/10",
+    "8/10"
+   ]
+  },
+  "VIDAL": {
+   "iptm": {
+    "min": 0.93,
+    "max": 0.93,
+    "mean": 0.93,
+    "median": 0.93,
+    "n": 5
+   },
+   "ptm": {
+    "min": 0.92,
+    "max": 0.93,
+    "mean": 0.924,
+    "median": 0.92,
+    "n": 5
+   },
+   "pae_min_crosschain_A": {
+    "min": 0.79,
+    "max": 0.8,
+    "mean": 0.794,
+    "median": 0.79,
+    "n": 5
+   },
+   "peptide_plddt_ca_mean": {
+    "min": 97.19,
+    "max": 97.24,
+    "mean": 97.21,
+    "median": 97.21,
+    "n": 5
+   },
+   "cintein_plddt_ca_mean": {
+    "min": 98.5,
+    "max": 98.56,
+    "mean": 98.542,
+    "median": 98.55,
+    "n": 5
+   },
+   "all_plddt_ca_mean": {
+    "min": 98.35,
+    "max": 98.4,
+    "mean": 98.39,
+    "median": 98.4,
+    "n": 5
+   },
+   "cys_ca_asp_ca_A": {
+    "min": 4.75,
+    "max": 4.94,
+    "mean": 4.848,
+    "median": 4.83,
+    "n": 5
+   },
+   "cys_sg_his_nd1_A": {
+    "min": 5.97,
+    "max": 6.26,
+    "mean": 6.1,
+    "median": 6.06,
+    "n": 5
+   },
+   "cys_ca_asn_ca_A": {
+    "min": 6.78,
+    "max": 7.32,
+    "mean": 7.106,
+    "median": 7.07,
+    "n": 5
+   },
+   "min_interchain_heavy_atom_A": {
+    "min": 2.57,
+    "max": 2.75,
+    "mean": 2.704,
+    "median": 2.73,
+    "n": 5
+   },
+   "peptide_contact_residues_4p5A": {
+    "min": 15.0,
+    "max": 15.0,
+    "mean": 15.0,
+    "median": 15.0,
+    "n": 5
+   },
+   "peptide_backbone_hbonds_3p5A": {
+    "min": 22.0,
+    "max": 23.0,
+    "mean": 22.4,
+    "median": 22.0,
+    "n": 5
+   },
+   "rmsd_to_run_m0_A": {
+    "min": 0.0,
+    "max": 0.167,
+    "mean": 0.109,
+    "median": 0.117,
+    "n": 5
+   },
+   "ranking_score": {
+    "min": 1.03,
+    "max": 1.03,
+    "mean": 1.03,
+    "median": 1.03,
+    "n": 5
+   },
+   "label": "VidaL C-intein(123) + N16 peptide CLPKEAVVQIRLTKKG (positive control)",
+   "seed": "30604",
+   "beta_extended": [
+    "12/14",
+    "12/14",
+    "12/14",
+    "12/14",
+    "12/14"
+   ]
+  }
+ },
+ "paired_deltas": {
+  "N12_vs_SCR": {
+   "iptm": {
+    "a_plus_b_minus": [
+     0.18,
+     0.17,
+     0.17,
+     0.2,
+     0.2
+    ],
+    "mean_delta": 0.184,
+    "all_greater": true,
+    "all_less": false
+   },
+   "ptm": {
+    "a_plus_b_minus": [
+     0.05,
+     0.03,
+     0.04,
+     0.04,
+     0.05
+    ],
+    "mean_delta": 0.042,
+    "all_greater": true,
+    "all_less": false
+   },
+   "pae_min_crosschain_A": {
+    "a_plus_b_minus": [
+     -1.11,
+     -0.89,
+     -0.95,
+     -1.34,
+     -1.41
+    ],
+    "mean_delta": -1.14,
+    "all_greater": false,
+    "all_less": true
+   },
+   "peptide_plddt_ca_mean": {
+    "a_plus_b_minus": [
+     15.12,
+     14.54,
+     15.72,
+     17.31,
+     18.11
+    ],
+    "mean_delta": 16.16,
+    "all_greater": true,
+    "all_less": false
+   },
+   "cintein_plddt_ca_mean": {
+    "a_plus_b_minus": [
+     1.93,
+     1.82,
+     2.1,
+     2.24,
+     2.37
+    ],
+    "mean_delta": 2.092,
+    "all_greater": true,
+    "all_less": false
+   },
+   "cys_ca_asp_ca_A": {
+    "a_plus_b_minus": [
+     -7.31,
+     -7.36,
+     -7.17,
+     -7.32,
+     -7.47
+    ],
+    "mean_delta": -7.326,
+    "all_greater": false,
+    "all_less": true
+   },
+   "cys_sg_his_nd1_A": {
+    "a_plus_b_minus": [
+     -9.01,
+     -8.99,
+     -9.1,
+     -8.94,
+     -9.07
+    ],
+    "mean_delta": -9.022,
+    "all_greater": false,
+    "all_less": true
+   },
+   "cys_ca_asn_ca_A": {
+    "a_plus_b_minus": [
+     -5.96,
+     -6.52,
+     -6.4,
+     -5.9,
+     -6.07
+    ],
+    "mean_delta": -6.17,
+    "all_greater": false,
+    "all_less": true
+   },
+   "peptide_backbone_hbonds_3p5A": {
+    "a_plus_b_minus": [
+     1,
+     1,
+     1,
+     3,
+     3
+    ],
+    "mean_delta": 1.8,
+    "all_greater": true,
+    "all_less": false
+   }
+  },
+  "N12_vs_VIDAL": {
+   "iptm": {
+    "a_plus_b_minus": [
+     0.02,
+     0.01,
+     0.01,
+     0.01,
+     0.01
+    ],
+    "mean_delta": 0.012,
+    "all_greater": true,
+    "all_less": false
+   },
+   "ptm": {
+    "a_plus_b_minus": [
+     0.0,
+     -0.01,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean_delta": -0.002,
+    "all_greater": false,
+    "all_less": false
+   },
+   "pae_min_crosschain_A": {
+    "a_plus_b_minus": [
+     0.01,
+     0.01,
+     0.0,
+     0.01,
+     0.0
+    ],
+    "mean_delta": 0.006,
+    "all_greater": false,
+    "all_less": false
+   },
+   "peptide_plddt_ca_mean": {
+    "a_plus_b_minus": [
+     1.48,
+     1.55,
+     1.51,
+     1.5,
+     1.5
+    ],
+    "mean_delta": 1.508,
+    "all_greater": true,
+    "all_less": false
+   },
+   "cintein_plddt_ca_mean": {
+    "a_plus_b_minus": [
+     -0.13,
+     -0.09,
+     -0.1,
+     -0.12,
+     -0.15
+    ],
+    "mean_delta": -0.118,
+    "all_greater": false,
+    "all_less": true
+   },
+   "cys_ca_asp_ca_A": {
+    "a_plus_b_minus": [
+     -0.07,
+     -0.17,
+     -0.07,
+     -0.23,
+     -0.24
+    ],
+    "mean_delta": -0.156,
+    "all_greater": false,
+    "all_less": true
+   },
+   "cys_sg_his_nd1_A": {
+    "a_plus_b_minus": [
+     0.09,
+     0.15,
+     0.01,
+     -0.07,
+     -0.22
+    ],
+    "mean_delta": -0.008,
+    "all_greater": false,
+    "all_less": false
+   },
+   "cys_ca_asn_ca_A": {
+    "a_plus_b_minus": [
+     0.75,
+     0.71,
+     1.04,
+     0.49,
+     0.48
+    ],
+    "mean_delta": 0.694,
+    "all_greater": true,
+    "all_less": false
+   },
+   "peptide_backbone_hbonds_3p5A": {
+    "a_plus_b_minus": [
+     -5,
+     -5,
+     -6,
+     -4,
+     -5
+    ],
+    "mean_delta": -5.0,
+    "all_greater": false,
+    "all_less": true
+   }
+  },
+  "N12_vs_FUSED": {
+   "iptm": null,
+   "ptm": {
+    "a_plus_b_minus": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "mean_delta": 0.0,
+    "all_greater": false,
+    "all_less": false
+   },
+   "pae_min_crosschain_A": null,
+   "peptide_plddt_ca_mean": {
+    "a_plus_b_minus": [
+     2.24,
+     2.48,
+     2.3,
+     2.24,
+     2.34
+    ],
+    "mean_delta": 2.32,
+    "all_greater": true,
+    "all_less": false
+   },
+   "cintein_plddt_ca_mean": {
+    "a_plus_b_minus": [
+     1.05,
+     1.14,
+     1.13,
+     1.13,
+     1.13
+    ],
+    "mean_delta": 1.116,
+    "all_greater": true,
+    "all_less": false
+   },
+   "cys_ca_asp_ca_A": {
+    "a_plus_b_minus": [
+     -0.1,
+     -0.11,
+     -0.08,
+     0.12,
+     -0.03
+    ],
+    "mean_delta": -0.04,
+    "all_greater": false,
+    "all_less": false
+   },
+   "cys_sg_his_nd1_A": {
+    "a_plus_b_minus": [
+     0.3,
+     0.24,
+     0.19,
+     0.27,
+     0.43
+    ],
+    "mean_delta": 0.286,
+    "all_greater": true,
+    "all_less": false
+   },
+   "cys_ca_asn_ca_A": {
+    "a_plus_b_minus": [
+     -0.01,
+     0.03,
+     0.19,
+     0.35,
+     0.17
+    ],
+    "mean_delta": 0.146,
+    "all_greater": false,
+    "all_less": false
+   },
+   "peptide_backbone_hbonds_3p5A": null
+  }
+ },
+ "kabsch_summary": {
+  "within_run_5x5_range_A": {
+   "N12": [
+    0.117,
+    0.219
+   ],
+   "SCR": [
+    0.129,
+    0.25
+   ],
+   "FUSED": [
+    0.067,
+    0.122
+   ],
+   "VIDAL": [
+    0.103,
+    0.176
+   ]
+  },
+  "N12_vs_FUSED_142CA_range_A": [
+   0.577,
+   0.638
+  ],
+  "N12_vs_FUSED_142CA_m0_m0_A": 0.62,
+  "N12_vs_FUSED_Cintein130_range_A": [
+   0.582,
+   0.646
+  ],
+  "N12_vs_FUSED_N12peptide12_range_A": [
+   0.335,
+   0.43
+  ],
+  "per_residue_deviation_summary": {
+   "m0_m0_mean_A": 0.313,
+   "m0_m0_max_A": 6.195,
+   "m0_m0_argmax_fused_res": 13,
+   "m0_m0_N12_mean_A": 0.331,
+   "m0_m0_Cintein_mean_A": 0.311,
+   "m0_m0_rmsd_excl_fused_res13_A": 0.34,
+   "m0_m0_rmsd_excl_fused_res11_15_A": 0.297,
+   "25pair_mean_A": 0.311,
+   "25pair_max_A": 6.195,
+   "m0_m0_top10": [
+    {
+     "fused_res": 13,
+     "dev_A": 6.195
+    },
+    {
+     "fused_res": 12,
+     "dev_A": 1.423
+    },
+    {
+     "fused_res": 80,
+     "dev_A": 1.292
+    },
+    {
+     "fused_res": 14,
+     "dev_A": 0.985
+    },
+    {
+     "fused_res": 15,
+     "dev_A": 0.821
+    },
+    {
+     "fused_res": 62,
+     "dev_A": 0.774
+    },
+    {
+     "fused_res": 63,
+     "dev_A": 0.765
+    },
+    {
+     "fused_res": 11,
+     "dev_A": 0.71
+    },
+    {
+     "fused_res": 142,
+     "dev_A": 0.688
+    },
+    {
+     "fused_res": 79,
+     "dev_A": 0.57
+    }
+   ]
+  }
+ },
+ "catalytic_collapse_SCR_minus_N12": {
+  "cys_ca_asp_ca_A": {
+   "scr_minus_n12_min": 7.17,
+   "scr_minus_n12_max": 7.47,
+   "delta_per_model": [
+    7.31,
+    7.36,
+    7.17,
+    7.32,
+    7.47
+   ]
+  },
+  "cys_sg_his_nd1_A": {
+   "scr_minus_n12_min": 8.92,
+   "scr_minus_n12_max": 9.14,
+   "delta_per_model": [
+    9.01,
+    8.99,
+    9.1,
+    8.94,
+    9.07
+   ]
+  },
+  "cys_ca_asn_ca_A": {
+   "scr_minus_n12_min": 5.88,
+   "scr_minus_n12_max": 6.52,
+   "delta_per_model": [
+    5.96,
+    6.52,
+    6.4,
+    5.9,
+    6.07
+   ]
+  }
+ }
+}

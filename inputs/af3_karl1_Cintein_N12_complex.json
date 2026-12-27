@@ -1,0 +1,26 @@
+[
+ {
+  "name": "KARL1_Cintein130__N12peptide",
+  "modelSeeds": [
+   "30601"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "MQTKVIEIKDIKVGDMIKSYEDNKVVYKRVTNVWDTVVEHDQQIELVFTNGTTLSCSTDHPIMCLIGDTIAEKLPLELSTYDMVLCDSGITFLDEVKRPTNPIGYIDIEVEDTHVFYAATSGTDMVLTHN",
+     "count": 1,
+     "useStructureTemplate": true
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "CLTPDTKVEILV",
+     "count": 1,
+     "useStructureTemplate": true
+    }
+   }
+  ],
+  "dialect": "alphafoldserver",
+  "version": 3
+ }
+]

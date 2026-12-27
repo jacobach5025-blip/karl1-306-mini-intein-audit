@@ -1,0 +1,85 @@
+# 업데이트: 2026-12-27 13:20 KST
+cff-version: 1.2.0
+message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0, local preprint package, 2026-12-27; no DOI assigned yet) and the prior work it builds on (Claude Conjecture #306, Version 1, 2026-12-17; Sohail Zenodo triage 10.5281/zenodo.25577643; Burton et al. 2020 PNAS doi:10.1073/pnas.2003613117)."
+type: software
+title: "An independent computational audit of Claude Conjecture #306 (KARL-1): a four-run, 20-model AlphaFold Server benchmark of a 12-residue N-intein docked to the 130-residue C-intein, an Acinetobacter phage RNR insertion-site survey, and a scoped prior-audit ledger"
+abstract: >-
+  Independent computational audit of Claude Conjecture #306 (KARL-1 split intein; 12-aa N-intein
+  CLTPDTKVEILV). Phase 1 re-verifies the KARL-1 NrdA locus (NC_049441.1 / MH713599.1): insertion
+  41,811-43,118 = 1,308 nt = 36 (N12) + 3 (stop) + 879 (gap) + 390 (C-intein) = 436 codons, in-frame
+  before NrdA codon 287 (error vs conjecture = 0); +1 Cys131; virtual 803-aa spliced product 796/803
+  (99.1 %) identical to intact homolog UYL85993.1. In 73 Acinetobacter phage genomes (>=120 kb), 60/73
+  carry the insertion-site motif CSQGGIRK, the +1 residue is Cys in 60/60, 59 have intact NrdA
+  (56x803, 2x804, 1x750 aa), and the only split NrdA is KARL-1 (1/73). The 130-aa C-intein is a
+  canonical HINT fold (InterPro cd00081 4-130; IPR030934 107-131) with 1:1 gp41-1 catalytic mapping
+  (His63->His60, Asp107->Asp107, Thr123->Thr128, His124->His129, Asn125->Asn130). Phase 2: four
+  AlphaFold Server jobs x 5 models = 20 models (seeds 30601-30604): N12 test C-intein(130)+N12
+  (ipTM 0.94-0.95, pTM 0.92-0.93, PAE min 0.80 A, N12 pLDDT 98.70-98.74, Cys1CA-Asp107CA 4.65-4.76 A,
+  Cys1SG-His60ND1 6.02-6.15 A, Cys1CA-Asn130CA 7.78-7.82 A; 12/12 peptide contacts, 17-18 backbone
+  H-bonds); FUSED N12+C130 142-aa reference (pTM 0.92-0.93, all-CA pLDDT 97.20-97.29; 4.59-4.84,
+  5.61-5.88, 7.45-7.81 A); split-vs-fused 142-CA Kabsch RMSD 0.577-0.638 A over 25 pairs (m0-m0
+  0.620 A; 0.340 A excluding junction residue C-intein Met1 at 6.20 A); VidaL C123+N16 positive control
+  (ipTM 0.93, 0.79-0.80 A, N16 pLDDT 97.19-97.24, 4.75-4.94, 5.97-6.26, 6.78-7.32 A; peptide chain
+  templated on 6VGV); composition-matched scramble12 negative control (ipTM 0.74-0.77, pTM 0.87-0.89,
+  peptide pLDDT 80.59-84.20, 10-11 contacts, 15-16 backbone H-bonds -- docks the same beta-sheet edge,
+  but catalytic geometry collapses 6-9 A: Cys4CA-Asp107CA 11.93-12.12 A, Cys4SG-His60ND1
+  15.07-15.16 A, Cys4CA-Asn130CA 13.70-14.30 A; paired deltas -7.33, -9.02, -6.17 A, 5/5). Scoped
+  prior-audit ledger: 0 prior audits in searched public indexes (Zenodo, GitHub, Europe PMC,
+  PostPrint, cached web; X not searched); the only record mentioning #306 is Sohail's Zenodo triage
+  10.5281/zenodo.25577643, which is not evidence for or against the conjecture. NOT claimed: splicing,
+  binding or catalysis (in vitro splicing untested); AF3 confidence alone as sequence-specific
+  evidence; reproduction of the conjecture's 195-group / dN/dS / raw-read statistics (unverified,
+  [미확인]); direct RMSD against 6VGV crystal coordinates (not computed); five models per job share
+  one seed (not independent biological replicates); no priority claim. No wet-lab data; not peer
+  reviewed.
+authors:
+  - name: "Gilboda (@gilboda1), Ph.D."
+    alias: gilboda1
+    orcid: "https://orcid.org/0009-0007-7658-6561"
+version: "1.0.0"
+date-released: 2026-12-27
+license: CC-BY-4.0
+keywords:
+  - KARL-1
+  - Acinetobacter phage
+  - NrdA
+  - ribonucleotide reductase
+  - split intein
+  - 12-residue N-intein
+  - HINT domain
+  - Claude Conjecture 306
+  - AlphaFold Server
+  - AlphaFold 3
+  - VidaL
+  - positive control
+  - composition-matched scramble
+  - Kabsch RMSD
+  - catalytic triad
+# v1.0.0 — local preprint package (publish/karl1-306-mini-intein-audit/), 2026-12-27 — no DOI assigned (not deposited)
+# Related records: Claude Conjecture #306 https://conjectures.claude.com/genome-gazing/306 ; Zenodo triage 10.5281/zenodo.25577643 ; Burton et al. 2020 PNAS 10.1073/pnas.2003613117
+references:
+  - type: article
+    title: "Claude Conjectures — Conjecture #306: Split inteins in some phage ribonucleotide reductases may have N-terminal fragments of only 12 residues (Version 1, 2026-12-17)"
+    authors:
+      - name: "Anthropic"
+    year: 2026
+    url: "https://conjectures.claude.com/genome-gazing/306"
+  - type: article
+    title: "Live-cell protein engineering with an ultra-short split intein"
+    authors:
+      - name: "Burton, A.J."
+      - name: "Haugbro, M."
+      - name: "Parisi, E."
+      - name: "Muir, T.W."
+    journal: "Proceedings of the National Academy of Sciences of the United States of America"
+    volume: 117
+    start: 12041
+    end: 12049
+    year: 2020
+    doi: "10.1073/pnas.2003613117"
+  - type: dataset
+    title: "Agentic Multimodal Triage (prioritisation triage; mentions Conjecture #306; not evidence for or against any conjecture)"
+    authors:
+      - name: "Sohail"
+    year: 2026
+    doi: "10.5281/zenodo.25577643"

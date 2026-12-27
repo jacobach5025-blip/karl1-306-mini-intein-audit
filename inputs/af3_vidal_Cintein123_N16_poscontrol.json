@@ -1,0 +1,26 @@
+[
+ {
+  "name": "VidaL_Cintein123__N16peptide",
+  "modelSeeds": [
+   "30604"
+  ],
+  "sequences": [
+   {
+    "proteinChain": {
+     "sequence": "MIEEKKVTVQELRELYLSGEYTIEIDTPDGYQTIGKWFDKGVLSMVRVATATYETVCAFNHMIQLADNTWVQACELDVGVDIQTAAGIQPVMLVEDTSDAECYDFEVMHPNHRYYGDGIVSHN",
+     "count": 1,
+     "useStructureTemplate": true
+    }
+   },
+   {
+    "proteinChain": {
+     "sequence": "CLPKEAVVQIRLTKKG",
+     "count": 1,
+     "useStructureTemplate": true
+    }
+   }
+  ],
+  "dialect": "alphafoldserver",
+  "version": 3
+ }
+]
